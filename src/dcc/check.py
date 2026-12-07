@@ -270,6 +270,22 @@ def _lm_z(runs, vmap, lm, nperm, rng):
     return obs, mu, (obs - mu) / sd if sd else None, (sum(1 for x in null if x >= obs) + 1) / (nperm + 1)
 
 
+def lm_power(n_runs, lexsize):
+    """Bilinear interpolation (log scales) in the calibration grid data/lm_power.json; None if absent."""
+    path = os.path.join(DATA, 'lm_power.json')
+    if not os.path.exists(path): return None
+    g = json.load(open(path))['grid']
+    L = sorted({int(k.split('|')[0]) for k in g}); N = sorted({int(k.split('|')[1]) for k in g})
+    def bracket(v, xs):
+        v = min(max(v, xs[0]), xs[-1])
+        for a, b in zip(xs, xs[1:]):
+            if a <= v <= b: return a, b, (math.log(v) - math.log(a)) / (math.log(b) - math.log(a)) if b > a else 0.0
+        return xs[-1], xs[-1], 0.0
+    l0, l1, tl = bracket(lexsize, L); n0, n1, tn = bracket(n_runs, N)
+    f = lambda l, n: g[f'{l}|{n}']
+    return (1 - tl) * ((1 - tn) * f(l0, n0) + tn * f(l0, n1)) + tl * ((1 - tn) * f(l1, n0) + tn * f(l1, n1))
+
+
 def check_lm(corpus, vmap, lang, nperm=1000, seed=20261207, controls=None, nperm_controls=None):
     rng = random.Random(seed)
     vmap = clean_map(vmap)
@@ -304,7 +320,10 @@ def check_lm(corpus, vmap, lang, nperm=1000, seed=20261207, controls=None, nperm
         for _ in range(100):
             p_ = vv[:]; rng.shuffle(p_); nl.append(_score(rr, dict(zip(ks, p_)), lm_tr))
         det += (sum(1 for x in nl if x >= o) + 1) / 101 < 0.05
-    rep['power'] = det / 20
+    rep['power_planted_ideal'] = det / 20     # best case: clean dictionary words, perfectly correct values
+    rep['power'] = lm_power(len(runs), len(words))
+    rep['power_basis'] = 'calibrated on real Linear B text (Greek), full decision rule, 20% of values wrong' if rep['power'] is not None else 'planted (no calibration table)'
+    if rep['power'] is None: rep['power'] = rep['power_planted_ideal']
     sig = rep['p'] < rep['alpha_bonferroni']
     beats = z is not None and (not zc or z > max(zc))
     if sig and beats: rep['verdict'] = 'PASS'

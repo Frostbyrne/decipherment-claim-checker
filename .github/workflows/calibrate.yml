@@ -10,7 +10,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: REPS=8 timeout 1680 python -I tools/calibrate_lm.py > lm_calib.log 2>&1 || true
+      - run: REPS=20 timeout 1680 python -I tools/calibrate_lm.py > lm_calib.log 2>&1 || true
       - uses: actions/upload-artifact@v4
         with:
           name: lm-calib
