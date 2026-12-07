@@ -28,6 +28,7 @@ jobs:
           mine=$(echo $ids | tr ' ' '\n' | awk -v s=${{ matrix.shard }} 'NR%6==s' | tr '\n' ' ')
           echo "shard ${{ matrix.shard }}: $mine"
           rm -f docs/leaderboard.json
+          if [ -z "$(echo $mine | tr -d ' ')" ]; then echo "no claims in this shard"; mkdir -p out; echo skipped > out/shard.log; exit 0; fi
           NPERM=300 python -I tools/build_leaderboard.py $mine > shard.log 2>&1 || true
           mkdir -p out && cp docs/leaderboard.json out/shard${{ matrix.shard }}.json 2>/dev/null || true; cp shard.log out/
       - uses: actions/upload-artifact@v4
