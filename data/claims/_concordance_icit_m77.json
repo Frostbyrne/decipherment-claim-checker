@@ -1,0 +1,2275 @@
+{
+ "id": "_concordance_icit_m77",
+ "what": "ICIT (Wells) sign id -> Mahadevan 1977 sign number, empirically aligned from parallel transcriptions of the same inscriptions (pairs = aligned token count, share = fraction of that ICIT sign's aligned tokens mapping to this M77 sign). Many-to-one.",
+ "source": "dbourdeau/cyphersolver targets/indus/data/icit_m77_map.tsv via Savirinc/indus-script indus-lab/raw/icit_m77_map.tsv (GPL-3.0 lineage)",
+ "map": {
+  "ICIT740": {
+   "m77": "342",
+   "pairs": 574,
+   "share": 0.99,
+   "icit_count": 1166
+  },
+  "ICIT002": {
+   "m77": "99",
+   "pairs": 319,
+   "share": 0.96,
+   "icit_count": 572
+  },
+  "ICIT220": {
+   "m77": "59",
+   "pairs": 146,
+   "share": 0.92,
+   "icit_count": 274
+  },
+  "ICIT240": {
+   "m77": "67",
+   "pairs": 126,
+   "share": 0.93,
+   "icit_count": 246
+  },
+  "ICIT032": {
+   "m77": "87",
+   "pairs": 117,
+   "share": 0.96,
+   "icit_count": 232
+  },
+  "ICIT060": {
+   "m77": "123",
+   "pairs": 112,
+   "share": 0.99,
+   "icit_count": 171
+  },
+  "ICIT820": {
+   "m77": "391",
+   "pairs": 111,
+   "share": 0.99,
+   "icit_count": 169
+  },
+  "ICIT390": {
+   "m77": "162",
+   "pairs": 101,
+   "share": 0.93,
+   "icit_count": 174
+  },
+  "ICIT520": {
+   "m77": "211",
+   "pairs": 104,
+   "share": 1.0,
+   "icit_count": 205
+  },
+  "ICIT741": {
+   "m77": "343",
+   "pairs": 90,
+   "share": 0.87,
+   "icit_count": 152
+  },
+  "ICIT235": {
+   "m77": "65",
+   "pairs": 98,
+   "share": 1.0,
+   "icit_count": 181
+  },
+  "ICIT233": {
+   "m77": "72",
+   "pairs": 88,
+   "share": 0.93,
+   "icit_count": 134
+  },
+  "ICIT400": {
+   "m77": "176",
+   "pairs": 93,
+   "share": 0.98,
+   "icit_count": 303
+  },
+  "ICIT861": {
+   "m77": "267",
+   "pairs": 88,
+   "share": 0.98,
+   "icit_count": 164
+  },
+  "ICIT033": {
+   "m77": "89",
+   "pairs": 86,
+   "share": 0.99,
+   "icit_count": 175
+  },
+  "ICIT817": {
+   "m77": "267",
+   "pairs": 74,
+   "share": 0.95,
+   "icit_count": 135
+  },
+  "ICIT920": {
+   "m77": "293",
+   "pairs": 72,
+   "share": 0.99,
+   "icit_count": 112
+  },
+  "ICIT001": {
+   "m77": "97",
+   "pairs": 40,
+   "share": 0.55,
+   "icit_count": 151
+  },
+  "ICIT590": {
+   "m77": "249",
+   "pairs": 68,
+   "share": 0.97,
+   "icit_count": 148
+  },
+  "ICIT031": {
+   "m77": "86",
+   "pairs": 63,
+   "share": 0.94,
+   "icit_count": 122
+  },
+  "ICIT705": {
+   "m77": "336",
+   "pairs": 66,
+   "share": 1.0,
+   "icit_count": 117
+  },
+  "ICIT803": {
+   "m77": "387",
+   "pairs": 57,
+   "share": 0.93,
+   "icit_count": 98
+  },
+  "ICIT615": {
+   "m77": "245",
+   "pairs": 59,
+   "share": 0.98,
+   "icit_count": 172
+  },
+  "ICIT176": {
+   "m77": "48",
+   "pairs": 58,
+   "share": 0.98,
+   "icit_count": 135
+  },
+  "ICIT798": {
+   "m77": "53",
+   "pairs": 59,
+   "share": 1.0,
+   "icit_count": 100
+  },
+  "ICIT090": {
+   "m77": "1",
+   "pairs": 59,
+   "share": 1.0,
+   "icit_count": 104
+  },
+  "ICIT100": {
+   "m77": "8",
+   "pairs": 47,
+   "share": 0.96,
+   "icit_count": 87
+  },
+  "ICIT760": {
+   "m77": "347",
+   "pairs": 47,
+   "share": 0.98,
+   "icit_count": 86
+  },
+  "ICIT003": {
+   "m77": "102",
+   "pairs": 47,
+   "share": 1.0,
+   "icit_count": 110
+  },
+  "ICIT806": {
+   "m77": "389",
+   "pairs": 46,
+   "share": 0.98,
+   "icit_count": 101
+  },
+  "ICIT415": {
+   "m77": "171",
+   "pairs": 46,
+   "share": 0.98,
+   "icit_count": 108
+  },
+  "ICIT368": {
+   "m77": "402",
+   "pairs": 43,
+   "share": 0.96,
+   "icit_count": 68
+  },
+  "ICIT140": {
+   "m77": "17",
+   "pairs": 41,
+   "share": 1.0,
+   "icit_count": 68
+  },
+  "ICIT231": {
+   "m77": "70",
+   "pairs": 35,
+   "share": 0.95,
+   "icit_count": 57
+  },
+  "ICIT900": {
+   "m77": "287",
+   "pairs": 34,
+   "share": 0.92,
+   "icit_count": 71
+  },
+  "ICIT550": {
+   "m77": "216",
+   "pairs": 33,
+   "share": 0.89,
+   "icit_count": 75
+  },
+  "ICIT706": {
+   "m77": "336",
+   "pairs": 35,
+   "share": 1.0,
+   "icit_count": 60
+  },
+  "ICIT255": {
+   "m77": "51",
+   "pairs": 35,
+   "share": 1.0,
+   "icit_count": 79
+  },
+  "ICIT151": {
+   "m77": "12",
+   "pairs": 32,
+   "share": 0.97,
+   "icit_count": 46
+  },
+  "ICIT125": {
+   "m77": "28",
+   "pairs": 31,
+   "share": 1.0,
+   "icit_count": 42
+  },
+  "ICIT527": {
+   "m77": "254",
+   "pairs": 30,
+   "share": 1.0,
+   "icit_count": 38
+  },
+  "ICIT692": {
+   "m77": "150",
+   "pairs": 28,
+   "share": 1.0,
+   "icit_count": 51
+  },
+  "ICIT017": {
+   "m77": "112",
+   "pairs": 28,
+   "share": 1.0,
+   "icit_count": 48
+  },
+  "ICIT503": {
+   "m77": "204",
+   "pairs": 27,
+   "share": 1.0,
+   "icit_count": 66
+  },
+  "ICIT575": {
+   "m77": "197",
+   "pairs": 25,
+   "share": 1.0,
+   "icit_count": 47
+  },
+  "ICIT840": {
+   "m77": "403",
+   "pairs": 25,
+   "share": 1.0,
+   "icit_count": 78
+  },
+  "ICIT717": {
+   "m77": "341",
+   "pairs": 22,
+   "share": 0.92,
+   "icit_count": 33
+  },
+  "ICIT055": {
+   "m77": "121",
+   "pairs": 23,
+   "share": 0.96,
+   "icit_count": 40
+  },
+  "ICIT405": {
+   "m77": "169",
+   "pairs": 23,
+   "share": 1.0,
+   "icit_count": 79
+  },
+  "ICIT061": {
+   "m77": "124",
+   "pairs": 23,
+   "share": 1.0,
+   "icit_count": 63
+  },
+  "ICIT460": {
+   "m77": "230",
+   "pairs": 23,
+   "share": 1.0,
+   "icit_count": 37
+  },
+  "ICIT440": {
+   "m77": "127",
+   "pairs": 22,
+   "share": 1.0,
+   "icit_count": 36
+  },
+  "ICIT350": {
+   "m77": "175",
+   "pairs": 22,
+   "share": 1.0,
+   "icit_count": 32
+  },
+  "ICIT407": {
+   "m77": "169",
+   "pairs": 21,
+   "share": 1.0,
+   "icit_count": 97
+  },
+  "ICIT416": {
+   "m77": "173",
+   "pairs": 19,
+   "share": 0.95,
+   "icit_count": 30
+  },
+  "ICIT004": {
+   "m77": "104",
+   "pairs": 20,
+   "share": 1.0,
+   "icit_count": 55
+  },
+  "ICIT070": {
+   "m77": "155",
+   "pairs": 17,
+   "share": 0.89,
+   "icit_count": 28
+  },
+  "ICIT742": {
+   "m77": "344",
+   "pairs": 16,
+   "share": 0.84,
+   "icit_count": 25
+  },
+  "ICIT923": {
+   "m77": "296",
+   "pairs": 18,
+   "share": 1.0,
+   "icit_count": 35
+  },
+  "ICIT435": {
+   "m77": "130",
+   "pairs": 18,
+   "share": 1.0,
+   "icit_count": 46
+  },
+  "ICIT156": {
+   "m77": "15",
+   "pairs": 17,
+   "share": 1.0,
+   "icit_count": 29
+  },
+  "ICIT904": {
+   "m77": "294",
+   "pairs": 14,
+   "share": 0.88,
+   "icit_count": 34
+  },
+  "ICIT388": {
+   "m77": "327",
+   "pairs": 15,
+   "share": 0.94,
+   "icit_count": 28
+  },
+  "ICIT690": {
+   "m77": "149",
+   "pairs": 16,
+   "share": 1.0,
+   "icit_count": 64
+  },
+  "ICIT226": {
+   "m77": "60",
+   "pairs": 12,
+   "share": 0.8,
+   "icit_count": 22
+  },
+  "ICIT585": {
+   "m77": "194",
+   "pairs": 15,
+   "share": 1.0,
+   "icit_count": 33
+  },
+  "ICIT455": {
+   "m77": "233",
+   "pairs": 13,
+   "share": 0.93,
+   "icit_count": 27
+  },
+  "ICIT142": {
+   "m77": "25",
+   "pairs": 13,
+   "share": 0.93,
+   "icit_count": 47
+  },
+  "ICIT595": {
+   "m77": "252",
+   "pairs": 13,
+   "share": 0.93,
+   "icit_count": 28
+  },
+  "ICIT892": {
+   "m77": "307",
+   "pairs": 13,
+   "share": 1.0,
+   "icit_count": 48
+  },
+  "ICIT154": {
+   "m77": "15",
+   "pairs": 12,
+   "share": 1.0,
+   "icit_count": 31
+  },
+  "ICIT482": {
+   "m77": "135",
+   "pairs": 11,
+   "share": 0.92,
+   "icit_count": 20
+  },
+  "ICIT016": {
+   "m77": "109",
+   "pairs": 10,
+   "share": 0.91,
+   "icit_count": 30
+  },
+  "ICIT790": {
+   "m77": "373",
+   "pairs": 11,
+   "share": 1.0,
+   "icit_count": 35
+  },
+  "ICIT632": {
+   "m77": "244",
+   "pairs": 11,
+   "share": 1.0,
+   "icit_count": 17
+  },
+  "ICIT005": {
+   "m77": "106",
+   "pairs": 11,
+   "share": 1.0,
+   "icit_count": 24
+  },
+  "ICIT700": {
+   "m77": "328",
+   "pairs": 9,
+   "share": 0.82,
+   "icit_count": 41
+  },
+  "ICIT320": {
+   "m77": "182",
+   "pairs": 10,
+   "share": 1.0,
+   "icit_count": 14
+  },
+  "ICIT745": {
+   "m77": "345",
+   "pairs": 10,
+   "share": 1.0,
+   "icit_count": 16
+  },
+  "ICIT165": {
+   "m77": "319",
+   "pairs": 10,
+   "share": 1.0,
+   "icit_count": 17
+  },
+  "ICIT555": {
+   "m77": "222",
+   "pairs": 10,
+   "share": 1.0,
+   "icit_count": 16
+  },
+  "ICIT752": {
+   "m77": "358",
+   "pairs": 10,
+   "share": 1.0,
+   "icit_count": 43
+  },
+  "ICIT621": {
+   "m77": "242",
+   "pairs": 10,
+   "share": 1.0,
+   "icit_count": 13
+  },
+  "ICIT832": {
+   "m77": "375",
+   "pairs": 9,
+   "share": 0.9,
+   "icit_count": 16
+  },
+  "ICIT679": {
+   "m77": "139",
+   "pairs": 10,
+   "share": 1.0,
+   "icit_count": 13
+  },
+  "ICIT190": {
+   "m77": "54",
+   "pairs": 10,
+   "share": 1.0,
+   "icit_count": 14
+  },
+  "ICIT236": {
+   "m77": "66",
+   "pairs": 8,
+   "share": 0.89,
+   "icit_count": 19
+  },
+  "ICIT171": {
+   "m77": "409",
+   "pairs": 9,
+   "share": 1.0,
+   "icit_count": 17
+  },
+  "ICIT809": {
+   "m77": "375",
+   "pairs": 9,
+   "share": 1.0,
+   "icit_count": 17
+  },
+  "ICIT921": {
+   "m77": "301",
+   "pairs": 7,
+   "share": 0.88,
+   "icit_count": 12
+  },
+  "ICIT335": {
+   "m77": "192",
+   "pairs": 8,
+   "share": 1.0,
+   "icit_count": 24
+  },
+  "ICIT347": {
+   "m77": "18",
+   "pairs": 8,
+   "share": 1.0,
+   "icit_count": 9
+  },
+  "ICIT384": {
+   "m77": "326",
+   "pairs": 8,
+   "share": 1.0,
+   "icit_count": 15
+  },
+  "ICIT243": {
+   "m77": "75",
+   "pairs": 8,
+   "share": 1.0,
+   "icit_count": 9
+  },
+  "ICIT072": {
+   "m77": "155",
+   "pairs": 8,
+   "share": 1.0,
+   "icit_count": 11
+  },
+  "ICIT630": {
+   "m77": "244",
+   "pairs": 8,
+   "share": 1.0,
+   "icit_count": 14
+  },
+  "ICIT812": {
+   "m77": "381",
+   "pairs": 8,
+   "share": 1.0,
+   "icit_count": 8
+  },
+  "ICIT035": {
+   "m77": "96",
+   "pairs": 8,
+   "share": 1.0,
+   "icit_count": 11
+  },
+  "ICIT853": {
+   "m77": "264",
+   "pairs": 8,
+   "share": 1.0,
+   "icit_count": 10
+  },
+  "ICIT850": {
+   "m77": "261",
+   "pairs": 5,
+   "share": 0.71,
+   "icit_count": 28
+  },
+  "ICIT315": {
+   "m77": "186",
+   "pairs": 7,
+   "share": 1.0,
+   "icit_count": 8
+  },
+  "ICIT222": {
+   "m77": "62",
+   "pairs": 5,
+   "share": 0.71,
+   "icit_count": 16
+  },
+  "ICIT406": {
+   "m77": "169",
+   "pairs": 7,
+   "share": 1.0,
+   "icit_count": 8
+  },
+  "ICIT845": {
+   "m77": "407",
+   "pairs": 6,
+   "share": 0.86,
+   "icit_count": 40
+  },
+  "ICIT773": {
+   "m77": "348",
+   "pairs": 7,
+   "share": 1.0,
+   "icit_count": 8
+  },
+  "ICIT877": {
+   "m77": "284",
+   "pairs": 7,
+   "share": 1.0,
+   "icit_count": 14
+  },
+  "ICIT565": {
+   "m77": "224",
+   "pairs": 7,
+   "share": 1.0,
+   "icit_count": 9
+  },
+  "ICIT065": {
+   "m77": "125",
+   "pairs": 7,
+   "share": 1.0,
+   "icit_count": 10
+  },
+  "ICIT545": {
+   "m77": "215",
+   "pairs": 7,
+   "share": 1.0,
+   "icit_count": 8
+  },
+  "ICIT374": {
+   "m77": "400",
+   "pairs": 7,
+   "share": 1.0,
+   "icit_count": 9
+  },
+  "ICIT844": {
+   "m77": "406",
+   "pairs": 6,
+   "share": 1.0,
+   "icit_count": 7
+  },
+  "ICIT317": {
+   "m77": "186",
+   "pairs": 6,
+   "share": 1.0,
+   "icit_count": 7
+  },
+  "ICIT495": {
+   "m77": "205",
+   "pairs": 6,
+   "share": 1.0,
+   "icit_count": 16
+  },
+  "ICIT838": {
+   "m77": "387",
+   "pairs": 4,
+   "share": 0.67,
+   "icit_count": 12
+  },
+  "ICIT175": {
+   "m77": "47",
+   "pairs": 5,
+   "share": 0.83,
+   "icit_count": 13
+  },
+  "ICIT794": {
+   "m77": "58",
+   "pairs": 6,
+   "share": 1.0,
+   "icit_count": 7
+  },
+  "ICIT504": {
+   "m77": "206",
+   "pairs": 6,
+   "share": 1.0,
+   "icit_count": 9
+  },
+  "ICIT484": {
+   "m77": "136",
+   "pairs": 6,
+   "share": 1.0,
+   "icit_count": 10
+  },
+  "ICIT260": {
+   "m77": "76",
+   "pairs": 6,
+   "share": 1.0,
+   "icit_count": 8
+  },
+  "ICIT104": {
+   "m77": "41",
+   "pairs": 6,
+   "share": 1.0,
+   "icit_count": 17
+  },
+  "ICIT605": {
+   "m77": "258",
+   "pairs": 6,
+   "share": 1.0,
+   "icit_count": 12
+  },
+  "ICIT269": {
+   "m77": "81",
+   "pairs": 6,
+   "share": 1.0,
+   "icit_count": 8
+  },
+  "ICIT130": {
+   "m77": "19",
+   "pairs": 6,
+   "share": 1.0,
+   "icit_count": 7
+  },
+  "ICIT906": {
+   "m77": "303",
+   "pairs": 5,
+   "share": 0.83,
+   "icit_count": 7
+  },
+  "ICIT510": {
+   "m77": "253",
+   "pairs": 6,
+   "share": 1.0,
+   "icit_count": 8
+  },
+  "ICIT880": {
+   "m77": "286",
+   "pairs": 6,
+   "share": 1.0,
+   "icit_count": 7
+  },
+  "ICIT298": {
+   "m77": "180",
+   "pairs": 5,
+   "share": 1.0,
+   "icit_count": 7
+  },
+  "ICIT521": {
+   "m77": "212",
+   "pairs": 5,
+   "share": 1.0,
+   "icit_count": 6
+  },
+  "ICIT232": {
+   "m77": "71",
+   "pairs": 4,
+   "share": 0.8,
+   "icit_count": 8
+  },
+  "ICIT382": {
+   "m77": "325",
+   "pairs": 5,
+   "share": 1.0,
+   "icit_count": 11
+  },
+  "ICIT201": {
+   "m77": "412",
+   "pairs": 4,
+   "share": 0.8,
+   "icit_count": 5
+  },
+  "ICIT554": {
+   "m77": "226",
+   "pairs": 5,
+   "share": 1.0,
+   "icit_count": 8
+  },
+  "ICIT804": {
+   "m77": "388",
+   "pairs": 5,
+   "share": 1.0,
+   "icit_count": 6
+  },
+  "ICIT626": {
+   "m77": "247",
+   "pairs": 5,
+   "share": 1.0,
+   "icit_count": 6
+  },
+  "ICIT831": {
+   "m77": "379",
+   "pairs": 5,
+   "share": 1.0,
+   "icit_count": 13
+  },
+  "ICIT158": {
+   "m77": "15",
+   "pairs": 5,
+   "share": 1.0,
+   "icit_count": 25
+  },
+  "ICIT467": {
+   "m77": "178",
+   "pairs": 5,
+   "share": 1.0,
+   "icit_count": 7
+  },
+  "ICIT336": {
+   "m77": "193",
+   "pairs": 5,
+   "share": 1.0,
+   "icit_count": 8
+  },
+  "ICIT241": {
+   "m77": "68",
+   "pairs": 3,
+   "share": 0.6,
+   "icit_count": 9
+  },
+  "ICIT371": {
+   "m77": "397",
+   "pairs": 5,
+   "share": 1.0,
+   "icit_count": 7
+  },
+  "ICIT337": {
+   "m77": "193",
+   "pairs": 5,
+   "share": 1.0,
+   "icit_count": 11
+  },
+  "ICIT297": {
+   "m77": "180",
+   "pairs": 5,
+   "share": 1.0,
+   "icit_count": 12
+  },
+  "ICIT456": {
+   "m77": "234",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT250": {
+   "m77": "302",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 7
+  },
+  "ICIT161": {
+   "m77": "14",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 7
+  },
+  "ICIT413": {
+   "m77": "177",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 23
+  },
+  "ICIT526": {
+   "m77": "254",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 11
+  },
+  "ICIT645": {
+   "m77": "137",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 14
+  },
+  "ICIT540": {
+   "m77": "214",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 7
+  },
+  "ICIT776": {
+   "m77": "367",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 5
+  },
+  "ICIT354": {
+   "m77": "174",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 6
+  },
+  "ICIT101": {
+   "m77": "9",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 6
+  },
+  "ICIT491": {
+   "m77": "205",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 14
+  },
+  "ICIT518": {
+   "m77": "398",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 5
+  },
+  "ICIT443": {
+   "m77": "128",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT267": {
+   "m77": "81",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT064": {
+   "m77": "161",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 6
+  },
+  "ICIT202": {
+   "m77": "268",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT702": {
+   "m77": "329",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 6
+  },
+  "ICIT095": {
+   "m77": "18",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 13
+  },
+  "ICIT500": {
+   "m77": "209",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 16
+  },
+  "ICIT111": {
+   "m77": "32",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 8
+  },
+  "ICIT572": {
+   "m77": "195",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT772": {
+   "m77": "348",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 8
+  },
+  "ICIT502": {
+   "m77": "210",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT903": {
+   "m77": "290",
+   "pairs": 3,
+   "share": 0.75,
+   "icit_count": 4
+  },
+  "ICIT927": {
+   "m77": "294",
+   "pairs": 4,
+   "share": 1.0,
+   "icit_count": 6
+  },
+  "ICIT531": {
+   "m77": "228",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT530": {
+   "m77": "225",
+   "pairs": 2,
+   "share": 0.67,
+   "icit_count": 8
+  },
+  "ICIT480": {
+   "m77": "134",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 19
+  },
+  "ICIT703": {
+   "m77": "330",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 7
+  },
+  "ICIT611": {
+   "m77": "256",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT625": {
+   "m77": "261",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT890": {
+   "m77": "304",
+   "pairs": 2,
+   "share": 0.67,
+   "icit_count": 11
+  },
+  "ICIT132": {
+   "m77": "22",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT556": {
+   "m77": "221",
+   "pairs": 2,
+   "share": 0.67,
+   "icit_count": 4
+  },
+  "ICIT204": {
+   "m77": "56",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT263": {
+   "m77": "76",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 5
+  },
+  "ICIT808": {
+   "m77": "375",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT013": {
+   "m77": "103",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 21
+  },
+  "ICIT007": {
+   "m77": "110",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT137": {
+   "m77": "40",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 5
+  },
+  "ICIT018": {
+   "m77": "114",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 5
+  },
+  "ICIT746": {
+   "m77": "345",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT093": {
+   "m77": "3",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 6
+  },
+  "ICIT215": {
+   "m77": "415",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 6
+  },
+  "ICIT252": {
+   "m77": "302",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 6
+  },
+  "ICIT353": {
+   "m77": "175",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT564": {
+   "m77": "223",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT704": {
+   "m77": "336",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT345": {
+   "m77": "50",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT360": {
+   "m77": "202",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 6
+  },
+  "ICIT603": {
+   "m77": "238",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 6
+  },
+  "ICIT370": {
+   "m77": "397",
+   "pairs": 3,
+   "share": 1.0,
+   "icit_count": 5
+  },
+  "ICIT426": {
+   "m77": "190",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT905": {
+   "m77": "295",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 10
+  },
+  "ICIT193": {
+   "m77": "54",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT610": {
+   "m77": "257",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT244": {
+   "m77": "83",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT409": {
+   "m77": "169",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT216": {
+   "m77": "417",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT367": {
+   "m77": "402",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT472": {
+   "m77": "178",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 5
+  },
+  "ICIT097": {
+   "m77": "2",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 10
+  },
+  "ICIT636": {
+   "m77": "244",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 19
+  },
+  "ICIT420": {
+   "m77": "189",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT940": {
+   "m77": "64",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT770": {
+   "m77": "359",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT304": {
+   "m77": "180",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT257": {
+   "m77": "187",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT436": {
+   "m77": "130",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 14
+  },
+  "ICIT195": {
+   "m77": "54",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT836": {
+   "m77": "373",
+   "pairs": 1,
+   "share": 0.5,
+   "icit_count": 2
+  },
+  "ICIT543": {
+   "m77": "214",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT392": {
+   "m77": "162",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT825": {
+   "m77": "380",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT423": {
+   "m77": "190",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 6
+  },
+  "ICIT519": {
+   "m77": "386",
+   "pairs": 1,
+   "share": 0.5,
+   "icit_count": 7
+  },
+  "ICIT908": {
+   "m77": "298",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT155": {
+   "m77": "15",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT501": {
+   "m77": "210",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 31
+  },
+  "ICIT600": {
+   "m77": "87",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT683": {
+   "m77": "146",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT322": {
+   "m77": "182",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT891": {
+   "m77": "305",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT924": {
+   "m77": "297",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 5
+  },
+  "ICIT278": {
+   "m77": "84",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT450": {
+   "m77": "132",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT063": {
+   "m77": "125",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 9
+  },
+  "ICIT560": {
+   "m77": "219",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT814": {
+   "m77": "381",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT112": {
+   "m77": "34",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT279": {
+   "m77": "84",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT272": {
+   "m77": "80",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT081": {
+   "m77": "160",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT168": {
+   "m77": "322",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT879": {
+   "m77": "247",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT301": {
+   "m77": "180",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT346": {
+   "m77": "50",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT136": {
+   "m77": "38",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT786": {
+   "m77": "371",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT150": {
+   "m77": "10",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT710": {
+   "m77": "331",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT380": {
+   "m77": "323",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 8
+  },
+  "ICIT324": {
+   "m77": "182",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT071": {
+   "m77": "141",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT483": {
+   "m77": "259",
+   "pairs": 2,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT579": {
+   "m77": "198",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT429": {
+   "m77": "190",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT375": {
+   "m77": "401",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT914": {
+   "m77": "298",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT103": {
+   "m77": "9",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT221": {
+   "m77": "70",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT902": {
+   "m77": "300",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT542": {
+   "m77": "214",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT321": {
+   "m77": "183",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 13
+  },
+  "ICIT146": {
+   "m77": "47",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT468": {
+   "m77": "178",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 8
+  },
+  "ICIT950": {
+   "m77": "170",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT253": {
+   "m77": "302",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT870": {
+   "m77": "281",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT471": {
+   "m77": "178",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT811": {
+   "m77": "385",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT167": {
+   "m77": "321",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT048": {
+   "m77": "169",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 14
+  },
+  "ICIT305": {
+   "m77": "180",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT930": {
+   "m77": "393",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT863": {
+   "m77": "270",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT830": {
+   "m77": "375",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT728": {
+   "m77": "335",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT172": {
+   "m77": "322",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT294": {
+   "m77": "180",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT795": {
+   "m77": "305",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT365": {
+   "m77": "402",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 5
+  },
+  "ICIT561": {
+   "m77": "219",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT785": {
+   "m77": "370",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT895": {
+   "m77": "308",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT866": {
+   "m77": "274",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT082": {
+   "m77": "160",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT166": {
+   "m77": "320",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT952": {
+   "m77": "82",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT810": {
+   "m77": "381",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT194": {
+   "m77": "55",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT604": {
+   "m77": "176",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT856": {
+   "m77": "267",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT323": {
+   "m77": "182",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT768": {
+   "m77": "372",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT761": {
+   "m77": "357",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT958": {
+   "m77": "160",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT296": {
+   "m77": "180",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT121": {
+   "m77": "37",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT083": {
+   "m77": "159",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT859": {
+   "m77": "265",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT474": {
+   "m77": "178",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT762": {
+   "m77": "355",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT393": {
+   "m77": "164",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT262": {
+   "m77": "79",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT465": {
+   "m77": "178",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 6
+  },
+  "ICIT932": {
+   "m77": "318",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT362": {
+   "m77": "201",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT511": {
+   "m77": "253",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT372": {
+   "m77": "396",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT107": {
+   "m77": "4",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT329": {
+   "m77": "191",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT373": {
+   "m77": "399",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT693": {
+   "m77": "152",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT897": {
+   "m77": "311",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT344": {
+   "m77": "50",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT207": {
+   "m77": "57",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT796": {
+   "m77": "306",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT765": {
+   "m77": "349",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT734": {
+   "m77": "332",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT084": {
+   "m77": "159",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT119": {
+   "m77": "30",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT287": {
+   "m77": "395",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT684": {
+   "m77": "147",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT563": {
+   "m77": "214",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT144": {
+   "m77": "26",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT094": {
+   "m77": "38",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT872": {
+   "m77": "277",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT205": {
+   "m77": "57",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT122": {
+   "m77": "36",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT295": {
+   "m77": "180",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT428": {
+   "m77": "190",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT721": {
+   "m77": "338",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT894": {
+   "m77": "310",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT014": {
+   "m77": "105",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT694": {
+   "m77": "151",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT264": {
+   "m77": "78",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT944": {
+   "m77": "61",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT123": {
+   "m77": "16",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT849": {
+   "m77": "263",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT727": {
+   "m77": "333",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT466": {
+   "m77": "179",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT308": {
+   "m77": "180",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT953": {
+   "m77": "51",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT228": {
+   "m77": "74",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT034": {
+   "m77": "104",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 6
+  },
+  "ICIT729": {
+   "m77": "334",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT385": {
+   "m77": "326",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT444": {
+   "m77": "128",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT338": {
+   "m77": "193",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT533": {
+   "m77": "309",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT383": {
+   "m77": "136",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT045": {
+   "m77": "91",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT744": {
+   "m77": "344",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT343": {
+   "m77": "184",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT842": {
+   "m77": "404",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT291": {
+   "m77": "180",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT361": {
+   "m77": "203",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT689": {
+   "m77": "143",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT062": {
+   "m77": "124",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT006": {
+   "m77": "108",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT764": {
+   "m77": "350",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT307": {
+   "m77": "180",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT912": {
+   "m77": "292",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT824": {
+   "m77": "267",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 6
+  },
+  "ICIT878": {
+   "m77": "285",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT732": {
+   "m77": "332",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT412": {
+   "m77": "291",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT105": {
+   "m77": "4",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT208": {
+   "m77": "57",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT805": {
+   "m77": "389",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT481": {
+   "m77": "316",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT577": {
+   "m77": "291",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT286": {
+   "m77": "395",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT133": {
+   "m77": "23",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT292": {
+   "m77": "180",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 3
+  },
+  "ICIT635": {
+   "m77": "244",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT720": {
+   "m77": "340",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT525": {
+   "m77": "254",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT922": {
+   "m77": "180",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT127": {
+   "m77": "29",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 2
+  },
+  "ICIT157": {
+   "m77": "15",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT570": {
+   "m77": "199",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT153": {
+   "m77": "71",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 4
+  },
+  "ICIT281": {
+   "m77": "372",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  },
+  "ICIT029": {
+   "m77": "403",
+   "pairs": 1,
+   "share": 1.0,
+   "icit_count": 1
+  }
+ }
+}

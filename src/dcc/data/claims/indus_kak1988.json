@@ -1,0 +1,29 @@
+{
+ "id": "indus_kak1988",
+ "script": "Indus",
+ "corpus": "indus",
+ "kind": "claim",
+ "quality": "peer-reviewed (Cryptologia; 3rd-party transcription)",
+ "citation": "Kak, S. (1988) A frequency analysis of the Indus script. Cryptologia 12(3):129-143, Table 4",
+ "url": "https://github.com/dbourdeau/cyphersolver/tree/HEAD/targets/indus/keys",
+ "claimed_language": "Sanskrit / Indo-Aryan via Brahmi values",
+ "licence": "transcription: MIT (dbourdeau/cyphersolver); underlying publication copyright of author/publisher",
+ "notes": "Third-party transcription (dbourdeau/cyphersolver). Header: Kak 1988, A frequency analysis of the Indus script (Cryptologia 12(3), 129-143) | Table 4 'Tentative identification of the Indus characters', with Brahmi values, p. 136; text p. 137. | language: sa. Kak draws the signs; only the seven drawings that match one ICIT glyph without doubt are keyed | (matched against render_glyphs.py sheets). Left out as ambiguous: u (L), o, ga (triangle: 500/480/503), | ca (bow-tie: 530/550/455), ja (comb pair: 415/416), da, na (inverted T), ba (square), ma, ya (trident: 390/405/407), | sa's twin sha (plain arrow; the text gives the arrow to ai). Only 7 of Kak's ~17 tentative identifications matched unambiguously to ICIT glyphs; too few for testing.",
+ "sign_values": {
+  "M186": "a",
+  "M211": "ai",
+  "M001": "ta",
+  "M328": "pa",
+  "M287": "ra",
+  "M249": "va",
+  "M342": "sa"
+ },
+ "languages": [
+  "Sanskrit"
+ ],
+ "corpus_fetched_in_ci": true,
+ "modes": [
+  "lexical",
+  "lm"
+ ]
+}

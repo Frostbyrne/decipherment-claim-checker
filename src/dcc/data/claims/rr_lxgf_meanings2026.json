@@ -1,0 +1,46 @@
+{
+ "id": "rr_lxgf_meanings2026",
+ "script": "Rongorongo",
+ "corpus": "rongorongo",
+ "kind": "claim",
+ "quality": "repo (secondary aggregation, semantic)",
+ "citation": "lxgf (2026) rongorongo.top research platform, database/seeders/GlyphMeaningSeeder.php (glyph meanings with attributed sources)",
+ "url": "https://github.com/lxgf/rongorongo/blob/HEAD/database/seeders/GlyphMeaningSeeder.php",
+ "claimed_language": "Rapa Nui (semantic glosses in English, some Rapa Nui words)",
+ "licence": "MIT",
+ "notes": "SEMANTIC (meaning) glosses, not sound values; usable only for semantic/collocation tests (e.g. lunar calendar). Secondary aggregation: \"confirmed\" = 040/041/050/060 (Mamari lunar calendar, Barthel/Guy) and 280; several Barthel-code/meaning pairings look doubtful (e.g. 004 \"fish\", 003 \"bird\") and attributions are unverified.",
+ "sign_values": {
+  "040": "Crescent moon (waning)",
+  "041": "Crescent moon (waxing)",
+  "050": "Full moon",
+  "060": "New moon / dark moon",
+  "280": "Turtle (honu)",
+  "001": "Standing human figure",
+  "002": "Sitting figure / deity",
+  "003": "Bird (manu)",
+  "004": "Fish",
+  "005": "Plant / tree",
+  "006": "Frigate bird (makohe)",
+  "008": "Centipede / caterpillar (veri)",
+  "009": "Hand / arm",
+  "022": "Vulva / female symbol",
+  "063": "Sun (ra'a)",
+  "076": "Phallus / male symbol",
+  "095": "Double-headed figure",
+  "200": "Chief / king (ariki)",
+  "380": "Astronomer / figure with raised hands",
+  "430": "Crayfish / lobster",
+  "530": "Squid / octopus (heke)",
+  "600": "Bird-man (tangata manu)",
+  "700": "Figure with staff / deity",
+  "730": "Double figure / copulation"
+ },
+ "languages": [
+  "*"
+ ],
+ "not_testable": "gives English meanings, not sound values",
+ "corpus_fetched_in_ci": true,
+ "modes": [
+  "lm"
+ ]
+}

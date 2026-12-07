@@ -3,3 +3,6 @@ build/
 __pycache__/
 *.egg-info/
 raw/
+src/dcc/data/corpora/indus.json.gz
+src/dcc/data/corpora/rongorongo.json.gz
+src/dcc/data/lexicons/RapaNui.tsv.gz

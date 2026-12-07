@@ -1,0 +1,45 @@
+{
+ "id": "indus_parpola1994",
+ "script": "Indus",
+ "corpus": "indus",
+ "kind": "claim",
+ "quality": "book, peer-reviewed press (3rd-party transcription)",
+ "citation": "Parpola, A. (1994) Deciphering the Indus Script. Cambridge University Press. Fig. 15.2 and pp. 94-96, 179-280",
+ "url": "https://github.com/dbourdeau/cyphersolver/tree/HEAD/targets/indus/keys",
+ "claimed_language": "Proto-Dravidian",
+ "licence": "transcription: MIT (dbourdeau/cyphersolver); underlying publication copyright of author/publisher",
+ "notes": "Third-party transcription (dbourdeau/cyphersolver). Header: Parpola 1994 (Deciphering the Indus Script, CUP), Fig. 15.2 and pp. 94-96, 179-280: Proto-Dravidian | morpheme values proposed for single signs, on ICIT glyph ids (the sign sets of rebus_checks.py READINGS). | language: dra. kind: rebus (sound value of a Dravidian word; the gloss is what the sign depicts / means). | Ligatured fish carry the whole compound (roof + fish = mai-m-min). The pot 700 has no value in the table. Rebus/logographic morpheme values for single signs; ligatured fish carry the whole compound. Small key (~30 signs): low power.",
+ "sign_values": {
+  "M059": "min",
+  "M102": "mu",
+  "M089": "mu",
+  "M109": "aru",
+  "M112": "elu",
+  "M104": "nal",
+  "M105": "nal",
+  "M065": "maimmin",
+  "M072": "pacumin",
+  "M070": "pottumin",
+  "M375": "kan",
+  "M403": "muruku",
+  "M103": "cul",
+  "M076": "pillai",
+  "M087": "vel",
+  "M348": "vata",
+  "M367": "vata",
+  "M370": "vata",
+  "M371": "vata",
+  "M053": "kol",
+  "M058": "kol",
+  "M001": "al",
+  "M342": "a"
+ },
+ "languages": [
+  "*"
+ ],
+ "not_testable": "assigns Dravidian words (logograms/rebus) to signs",
+ "corpus_fetched_in_ci": true,
+ "modes": [
+  "lexical"
+ ]
+}

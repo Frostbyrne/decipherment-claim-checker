@@ -1,0 +1,30 @@
+{
+ "id": "cm_consensus1956_2013",
+ "script": "Cypro-Minoan",
+ "corpus": "cypro_minoan",
+ "kind": "claim",
+ "quality": "thesis compilation of peer-reviewed proposals",
+ "citation": "Consensus of nine comparative studies 1956-2013 (Sittig 1956; É. Masson 1973/1974; Saporetti 1976; Faucounau 1977/1980; Nahm 1981/1984; Duhoux 2009/2013; Facchetti et al. 2013; Olivier 2013; Steele 2013), as compiled in Valério 2016, PhD thesis, Universitat de Barcelona, Table 3.2 (p. 169).",
+ "url": "http://hdl.handle.net/10803/385842",
+ "claimed_language": "unspecified (value transfer)",
+ "licence": "(c) Valério, 2016; repository marks it openAccess (no CC licence stated)",
+ "notes": "Table 3.2 'Consensual or near-consensual hypothetical values of Cypro-Minoan syllabograms from comparative approaches (1956-2013)'. Consensual = 8-9 of 9 authors agree; near-consensual = 6-7 of 9. Stop values are generic ('p/ba' = p or b or other marked variant; 'l/ro' = l or r). A summary of earlier scholarship, not a new claim; useful as a baseline.",
+ "sign_values": {
+  "CM001": "we",
+  "CM004": "t/da",
+  "CM005": "l/ro",
+  "CM006": "p/ba",
+  "CM008": "na",
+  "CM023": "ti",
+  "CM025": "k/ga",
+  "CM044": "se",
+  "CM087": "l/ra",
+  "CM102": "a"
+ },
+ "languages": [
+  "*"
+ ],
+ "modes": [
+  "lexical"
+ ]
+}

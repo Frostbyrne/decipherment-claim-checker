@@ -1,0 +1,39 @@
+{
+ "id": "pd_colless",
+ "script": "Phaistos Disc",
+ "corpus": "phaistos_disc",
+ "kind": "claim",
+ "quality": "blog",
+ "citation": "B.E. Colless, 'The Phaistos Syllabary', Collesseum (personal website, Google Sites), accessed 2026-12-07.",
+ "url": "https://sites.google.com/view/collesseum/phaistosscript",
+ "claimed_language": "Minoan (Linear A/B value transfer by sign similarity)",
+ "licence": "not stated",
+ "notes": "single short text (~241 tokens, 45 sign types): low statistical power. Values are the bracketed Linear A/B comparisons on the sign list, e.g. 'PD 1: man striding ... [LAB 46 YE?]'; question marks are the author's. PD10 given as '[LB 25 HA?]' (LB25 = a2/ha). PD43 only 'cp. LAB66 TYA?' (comparison, not recorded). Source quality: blog (retired academic, personal hypothesis).",
+ "sign_values": {
+  "PD01": "ye?",
+  "PD10": "ha?",
+  "PD12": "qe?",
+  "PD14": "pe?",
+  "PD18": "ti?",
+  "PD20": "yo?",
+  "PD22": "sa",
+  "PD24": "de",
+  "PD25": "pa?",
+  "PD27": "ta?",
+  "PD29": "ma?",
+  "PD30": "qi? / qo?",
+  "PD35": "te?",
+  "PD37": "i?",
+  "PD39": "re?",
+  "PD42": "we?",
+  "PD45": "rya??"
+ },
+ "languages": [
+  "LinearA_readings",
+  "MycenaeanGreek_LinearB"
+ ],
+ "modes": [
+  "lexical",
+  "lm"
+ ]
+}

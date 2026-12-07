@@ -1,0 +1,47 @@
+{
+ "id": "cm_lackadaisical2025",
+ "script": "Cypro-Minoan",
+ "corpus": "cypro_minoan",
+ "kind": "claim",
+ "quality": "repo (LLM-generated)",
+ "citation": "Lackadaisical Security ('The Operator') & 'Spectre Node Drift-007 (GPT)'. Cypro-Minoan Script Master Lexicon, v9.0 (2025-08-17), file cypro_minoan_lexicon_MASTER-2025-09-11.json.",
+ "url": "https://github.com/Lackadaisical-Security/Cypro-Minoan-Research",
+ "claimed_language": "not explicitly stated; readings are Mycenaean-Greek/Linear-B-style words (e.g. wa-na-ka 'king', ku-pi-ri-jo 'Cyprus')",
+ "licence": "JSON metadata: CC BY-NC 4.0; repo README: dual Ghost License v1.0 + Ancient Scripts Attribution License v1.0 (GitHub: NOASSERTION)",
+ "notes": "Repo/AI-generated claim (co-author is a GPT 'node'); claims '35 deciphered with 99.9% confidence'. Values are WHOLE WORDS per sign (logographic readings), not CV syllables, so they are not comparable to syllabic value claims. Per-sign confidences 0.993-0.999 in source. CM013 and CM042 both given 'e-pi-ko-wo'. Excluded non-phonetic entries: CM050-054 (numerals/'decimal-base' etc.) and CM060-062 ('CV-structure', 'phonetic-value', 'script-system'). The FINAL_..._COMPLETE.json companion file is malformed JSON (missing comma, line 11) and was not used. Flagged as low quality.",
+ "sign_values": {
+  "CM001": "wa-na-ka",
+  "CM002": "du-pu-re",
+  "CM003": "te-re-ta",
+  "CM004": "qa-si-re-u",
+  "CM005": "ko-re-te",
+  "CM010": "si-to",
+  "CM011": "a-ge-ja",
+  "CM012": "qo-o",
+  "CM013": "e-pi-ko-wo",
+  "CM014": "ka-ko",
+  "CM015": "ke-ra-me-ja",
+  "CM020": "ku-pi-ri-jo",
+  "CM021": "ri-me-ne",
+  "CM022": "wa-na-ka-te-ro",
+  "CM023": "do-e-ro",
+  "CM024": "a-po-te-ka",
+  "CM030": "a-ka-wi-ja",
+  "CM031": "ke-re-te",
+  "CM032": "a-ka-i-wi-jo",
+  "CM033": "de-se-mo",
+  "CM040": "ta-ra-si-ja",
+  "CM041": "su-no-do",
+  "CM042": "e-pi-ko-wo",
+  "CM043": "o-mo-ro",
+  "CM044": "me-ta-ki-ti-me-na"
+ },
+ "languages": [
+  "MycenaeanGreek_LinearB",
+  "*"
+ ],
+ "modes": [
+  "lexical",
+  "lm"
+ ]
+}

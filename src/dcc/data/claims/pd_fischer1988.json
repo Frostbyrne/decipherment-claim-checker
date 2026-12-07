@@ -1,0 +1,23 @@
+{
+ "id": "pd_fischer1988",
+ "script": "Phaistos Disc",
+ "corpus": "phaistos_disc",
+ "kind": "claim",
+ "quality": "book via blog (2 values)",
+ "citation": "S.R. Fischer, Evidence for Hellenic Dialect in the Phaistos Disk, Bern: Peter Lang, 1988 (also Glyphbreaker, 1997); values as reported by B.E. Colless, 'The Phaistos Syllabary' (Collesseum website).",
+ "url": "https://sites.google.com/view/collesseum/phaistosscript",
+ "claimed_language": "Greek (Hellenic dialect)",
+ "licence": "not stated",
+ "notes": "single short text (~241 tokens, 45 sign types): low statistical power. Only two Fischer values found in open sources, both via Colless's blog: 'Steven Fischer suggests that A is represented on the Disc by the arrow (PD10)' and PD42 caterpillar 'Steven Fischer (p. 49) ... proposes WE'. Fischer's full grid (book) not accessed. Source quality: secondary blog report of a book (low). Essentially unusable for statistics.",
+ "sign_values": {
+  "PD10": "a",
+  "PD42": "we"
+ },
+ "languages": [
+  "AncientGreek"
+ ],
+ "modes": [
+  "lexical",
+  "lm"
+ ]
+}

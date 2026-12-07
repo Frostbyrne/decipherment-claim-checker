@@ -1,0 +1,54 @@
+{
+ "id": "la_lackadaisical2025",
+ "script": "Linear A",
+ "citation": "Lackadaisical Security (2025) Linear A Decipherment Project: Universal Multi-Script Cross-Correlation Analysis. FINAL_DECIPHERMENT_LINEAR_A.json, GitHub repository",
+ "url": "https://github.com/Lackadaisical-Security/Linear-A-Decipherment",
+ "language": "unspecified (\"Minoan\"; religious/administrative glosses)",
+ "licence": "CC-BY-NC-SA-4.0 (stated in file metadata)",
+ "numbering": "Source uses its own LA### labels plus a Unicode code point per sign; the two disagree from LA015 on (e.g. LA015 -> U+1060E = AB020). Keys kept as source labels; unicode_sign gives the Unicode-named AB sign. Neither has been reconciled.",
+ "sign_values": {
+  "LA001": "a",
+  "LA006": "da",
+  "LA011": "ja",
+  "LA015": "ke",
+  "LA016": "ki",
+  "LA017": "ko",
+  "LA018": "ku",
+  "LA019": "ma",
+  "LA020": "me"
+ },
+ "unicode_sign": {
+  "LA001": "AB001",
+  "LA006": "AB006",
+  "LA011": "AB011",
+  "LA015": "AB020",
+  "LA016": "AB021",
+  "LA017": "AB021F",
+  "LA018": "AB021M",
+  "LA019": "AB022",
+  "LA020": "AB022F"
+ },
+ "gloss": {
+  "LA001": "vowel_marker",
+  "LA006": "commodity_marker",
+  "LA011": "divine_invocation",
+  "LA015": "divine_epithet",
+  "LA016": "craft_specialist",
+  "LA017": "place_marker",
+  "LA018": "high_rank",
+  "LA019": "measured_recorded",
+  "LA020": "official_scribe"
+ },
+ "confidence": {
+  "LA001": 0.89,
+  "LA006": 0.85,
+  "LA011": 0.85,
+  "LA015": 0.86,
+  "LA016": 0.85,
+  "LA017": 0.86,
+  "LA018": 0.85,
+  "LA019": 0.88,
+  "LA020": 0.88
+ },
+ "notes": "LLM-style generated claim (91% \"publication standard\" self-assessment). 9 signs only. Values contradict the standard Linear B transfer (e.g. AB001 = /a/ vs LB da). Very low quality; ambiguous keys."
+}

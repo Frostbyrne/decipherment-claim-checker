@@ -1,0 +1,27 @@
+{
+ "id": "indus_mahadevan2014",
+ "script": "Indus",
+ "corpus": "indus",
+ "kind": "claim",
+ "quality": "journal/web essay (3rd-party transcription)",
+ "citation": "Mahadevan, I. (1998) The Arrow Sign in the Indus Script (harappa.com); Mahadevan, I. (2014) Dravidian Proof of the Indus Script via the Rig Veda, Bulletin of the Indus Research Centre 4",
+ "url": "https://github.com/dbourdeau/cyphersolver/tree/HEAD/targets/indus/keys",
+ "claimed_language": "Proto-Dravidian",
+ "licence": "transcription: MIT (dbourdeau/cyphersolver); underlying publication copyright of author/publisher",
+ "notes": "Third-party transcription (dbourdeau/cyphersolver). Header: Mahadevan 1998 and 2014: Dravidian values for the two endings and one four-sign phrase, on ICIT glyph ids. | language: dra. 'The Arrow Sign in the Indus Script' (harappa.com/arrow, 1998): arrow = *ampu, non-masculine | singular suffix *-(a)mp(u); jar = masculine singular suffix *-(a)nru. 'Dravidian Proof of the Indus Script via | the Rig Veda' (Bulletin of the IRC 4, 2014): WOLF HOOK CROSSROADS JAR = mar-kol-pat-(a)nr- 'merchant of the city', | his Fig. 2 = CISI II M-857, ICIT 255 435 690 740. 5 signs only; not testable statistically.",
+ "sign_values": {
+  "M342": "anru",
+  "M211": "ampu",
+  "M051": "mar",
+  "M130": "kol",
+  "M149": "pat"
+ },
+ "languages": [
+  "*"
+ ],
+ "not_testable": "assigns Dravidian words (logograms) to signs; 5 signs",
+ "corpus_fetched_in_ci": true,
+ "modes": [
+  "lexical"
+ ]
+}

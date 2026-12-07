@@ -1,0 +1,42 @@
+{
+ "id": "ch_lackadaisical2025",
+ "script": "Cretan Hieroglyphic",
+ "corpus": "cretan_hieroglyphic",
+ "kind": "claim",
+ "quality": "repo (LLM-generated)",
+ "citation": "Lackadaisical Security Linguistics Division, 'Cretan Hieroglyphic Script Decipherment: Complete six-phase Bronze Age Aegean analysis' (2025; master lexicon 2026-05-04), GitHub Lackadaisical-Security/Cretan-Hieroglyphics-Decipherment, file cretan_hieroglyphs_MASTER_2026-05-04.json (field transliteration).",
+ "url": "https://github.com/Lackadaisical-Security/Cretan-Hieroglyphics-Decipherment",
+ "claimed_language": "Minoan (Linear-B-style administrative vocabulary)",
+ "licence": "Ghost License v1.0 + Ancient Scripts Attribution License v1.0 (restrictive)",
+ "notes": "Whole-word logographic readings (Mycenaean Greek words such as wa-na-ka, ku-ro), not syllabic values; entries with '—' or numerals omitted (61 entries total, 20 with word readings). LLM-assisted, claims '99.9% confidence'. Source quality: repo, unreviewed (very low); unusable for CHIC-keyed tests without a concordance.",
+ "sign_values": {
+  "CH001": "wa-na-ka",
+  "CH002": "qa-si-re-u",
+  "CH003": "du-pu2-re",
+  "CH004": "i-je-re-u",
+  "CH005": "ko-re-te",
+  "CH011": "ri-no",
+  "CH012": "e-ra-wo",
+  "CH013": "ka-ko",
+  "CH014": "si-to",
+  "CH017": "ku-ru-so",
+  "CH018": "a-ke-ro",
+  "CH024": "me-to",
+  "CH025": "me-ri",
+  "CH026": "wi-no",
+  "CH027": "tu-na-no",
+  "CH029": "po-ti-ni-ja",
+  "CH032": "de-de-ro",
+  "CH035": "po-pu-re-ja",
+  "CH036": "e-re-pa",
+  "CH060": "ku-ro"
+ },
+ "languages": [
+  "LinearA_readings",
+  "MycenaeanGreek_LinearB"
+ ],
+ "modes": [
+  "lexical",
+  "lm"
+ ]
+}

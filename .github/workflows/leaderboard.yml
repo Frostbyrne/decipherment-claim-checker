@@ -13,17 +13,19 @@ jobs:
       max-parallel: 2
       fail-fast: false
       matrix:
-        shard: [0, 1]
+        shard: [0, 1, 2, 3, 4, 5]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: fetch external corpora (not redistributed)
+        run: python -I tools/fetch_ci_corpora.py || true
       - name: run shard
         run: |
           ids="${{ github.event.inputs.claims }}"
           if [ -z "$ids" ]; then ids=$(ls src/dcc/data/claims | sed 's/.json$//' | sort); fi
-          mine=$(echo $ids | tr ' ' '\n' | awk -v s=${{ matrix.shard }} 'NR%2==s' | tr '\n' ' ')
+          mine=$(echo $ids | tr ' ' '\n' | awk -v s=${{ matrix.shard }} 'NR%6==s' | tr '\n' ' ')
           echo "shard ${{ matrix.shard }}: $mine"
           rm -f docs/leaderboard.json
           NPERM=300 python -I tools/build_leaderboard.py $mine > shard.log 2>&1 || true

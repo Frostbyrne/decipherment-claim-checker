@@ -19,7 +19,7 @@ Verdicts: PASS (significant, specific, decision rule met) | NONSPECIFIC (signifi
 significant / not beaten) | FAIL (not significant although power >= 0.8: evidence against the claim) |
 INCONCLUSIVE (not significant and power < 0.8: the corpus cannot test this claim) | UNREADABLE (too few words).
 """
-import os, json, gzip, math, random, collections, bisect
+import os, re, json, gzip, math, random, collections, bisect
 from .spell import spell, normalize
 
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
@@ -53,6 +53,25 @@ def lexicons():
 def load_lexicon(lang):
     with gzip.open(os.path.join(DATA, 'lexicons', lang + '.tsv.gz'), 'rt', encoding='utf-8') as f:
         return [l.strip() for l in f if l.strip()]
+
+
+def clean_value(v):
+    """Claimed value -> phonemic string. Uncertainty marks dropped; for mixed 'LOGOGRAM; syllable' entries the
+    (last) lowercase syllabic reading is used; pure logogram names (all caps) are not phonetic -> None."""
+    if not isinstance(v, str): return None
+    v = v.replace('?', '').replace('(', '').replace(')', '').strip()
+    parts = [x.strip() for x in re.split(r'[;,/]| or ', v) if x.strip()]
+    low = [x for x in parts if not x.isupper()]
+    if not low: return None
+    return low[-1].lower()
+
+
+def clean_map(vmap):
+    out = {}
+    for k, v in vmap.items():
+        c = clean_value(v)
+        if c and normalize(c): out[k] = c
+    return out
 
 
 def read(corpus, vmap, minsyl=MINSYL):
@@ -171,6 +190,7 @@ def perm_null(corpus, vmap, lex, nperm, rng, minsyl=MINSYL):
 
 def check_lexical(corpus, vmap, lang, controls=None, nperm=200, seed=20261207, minsyl=MINSYL):
     rng = random.Random(seed)
+    vmap = clean_map(vmap)
     types = read(corpus, vmap, minsyl)
     controls = [l for l in (controls or [x for x in lexicons() if '_' not in x]) if l != lang]   # derived lexicons (with '_') are targets, never controls
     alpha = 0.05 / (len(controls) + 1)
@@ -252,6 +272,7 @@ def _lm_z(runs, vmap, lm, nperm, rng):
 
 def check_lm(corpus, vmap, lang, nperm=1000, seed=20261207, controls=None, nperm_controls=None):
     rng = random.Random(seed)
+    vmap = clean_map(vmap)
     words = [w.split('-') for w in load_lexicon(lang)]
     rng.shuffle(words); cut = int(len(words) * 0.8)
     lm = _lm(words)
@@ -290,4 +311,34 @@ def check_lm(corpus, vmap, lang, nperm=1000, seed=20261207, controls=None, nperm
     elif sig: rep['verdict'] = 'NONSPECIFIC'
     elif rep['power'] >= 0.8: rep['verdict'] = 'FAIL'
     else: rep['verdict'] = 'INCONCLUSIVE'
+    return rep
+
+
+def check_panel(corpus, vmap, langs=None, nperm=200, seed=20261207, minsyl=MINSYL):
+    """For claims that name no (bundled) language: every natural lexicon is a candidate; each is scored once and
+    judged against all the others (decision rule: Bonferroni over all candidates AND beats every other candidate)."""
+    rng = random.Random(seed)
+    vmap = clean_map(vmap)
+    langs = langs or [x for x in lexicons() if '_' not in x]
+    types = read(corpus, vmap, minsyl)
+    rep = {'mode': 'panel', 'language': 'any (panel)', 'minsyl': minsyl, 'n_readable_types': len(types), 'n_mapped_signs': len(vmap)}
+    if len(types) < 5:
+        rep['verdict'] = 'UNREADABLE'; rep['reason'] = f'only {len(types)} words of >= {minsyl} syllables are readable under the claimed values'
+        return rep
+    alpha = 0.05 / len(langs); res = {}
+    for l in langs:
+        lex = load_lexicon(l); r = lex_test(types, lex)
+        res[l] = {'K': r['K'], 'null_mean': r['null_mean'], 'z': r['z'], 'p': r['p'], 'lexicon_size': len(lex), 'pmf': r['pmf']}
+    best = max(res, key=lambda l: (res[l]['z'] if res[l]['z'] is not None else -9))
+    b = res[best]; others = [v['z'] for l, v in res.items() if l != best and v['z'] is not None]
+    rep.update({'best_language': best, 'K': b['K'], 'null_mean': b['null_mean'], 'z': b['z'], 'p': b['p'], 'alpha_bonferroni': alpha,
+                'max_control_z': max(others) if others else None,
+                'controls_significant': sorted(l for l, v in res.items() if l != best and v['p'] < alpha)})
+    # power: chance that a TRUE language with a large lexicon would be detected at this size (median-size lexicon used)
+    sizes = sorted(v['lexicon_size'] for v in res.values()); med = sizes[len(sizes) // 2]
+    rep['power_median_lexicon'] = power(len(types), med, b['pmf'], alpha, rng)
+    rep['power'] = rep['power_median_lexicon']
+    rep['candidates'] = {l: {k: v[k] for k in ['K', 'null_mean', 'z', 'p']} for l, v in res.items()}
+    sig = b['p'] < alpha; beats = b['z'] is not None and (not others or b['z'] > max(others))
+    rep['verdict'] = 'PASS' if sig and beats else ('NONSPECIFIC' if sig else ('FAIL' if rep['power'] >= 0.8 else 'INCONCLUSIVE'))
     return rep
