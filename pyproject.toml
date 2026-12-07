@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "decipherment-claim-checker"
-version = "0.2.1"
+version = "0.2.3"
 description = "Calibrated statistical controls for proposed decipherments of undeciphered scripts (Linear A, Cypro-Minoan, Cretan Hieroglyphic, Proto-Elamite)"
 readme = "README.md"
 requires-python = ">=3.9"

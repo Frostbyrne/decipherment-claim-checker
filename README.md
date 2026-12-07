@@ -40,9 +40,35 @@ The protocol's false-positive rate on unrelated control languages is 2 in 1,820 
 
 Lexicons: 21 languages from Wiktionary via kaikki.org (CC BY-SA 4.0); Elamite from CDLI; and two derived target lexicons (Mycenaean Greek from Linear B, and Linear A readings). Derived lexicons are never used as controls.
 
-## Leaderboard (v0.2: 34 claims across 7 scripts)
+## Leaderboard (v0.2.3: 36 entries across 7 scripts, including the Linear B positive control)
 
 `tools/build_leaderboard.py` runs every claim in `src/dcc/data/claims/`. To add a claim, open a pull request with a claim JSON giving citation, URL, claimed language(s) and sign values.
+
+## Corrections
+
+**2026-12-07: claimed sign values were re-spelled across sign boundaries (fixed in v0.2.3).** `read()` and the
+language-model score joined a word's claimed values into one string and re-spelled it. Vowels then merged across sign
+boundaries (`ma-ri-re-i` became `ma-ri-re`), and VC or consonant-only values lost or moved consonants. The same bug
+was reported in the sister project on [plasma-ai/kaphtor#3](https://github.com/plasma-ai/kaphtor/issues/3).
+
+Now each sign is spelled on its own, and sign-final consonants carry onto the next sign (`dcc.spell.respell_signs`).
+A regression test covers it.
+
+The bug changed the readings of 25 of the 36 entries. All 36 were re-scored, and the language-model power table
+(`data/lm_power.json`) was recalibrated with the corrected reader. Five verdicts changed:
+
+| Claim | Before | After | Cause |
+|---|---|---|---|
+| Dahl, Proto-Elamite values | LANGUAGE-LIKE | FAIL | the fix: the merged readings had looked language-like (p 0.027, now 0.92) |
+| Rao 1982, Indus | LANGUAGE-LIKE | FAIL | the fix: p 0.027, now 0.16 |
+| Colless, Phaistos Disc | LANGUAGE-LIKE | INCONCLUSIVE | borderline: p 0.020, now 0.066; readings unchanged |
+| Lackadaisical 2025, Cypro-Minoan | INCONCLUSIVE | FAIL | recalibrated power crossed 0.8 (0.78, now 0.86) |
+| Kak 1988, Indus | INCONCLUSIVE | FAIL | recalibrated power crossed 0.8 (0.79, now 0.85); readings unchanged |
+
+Only the first two changes come from the fix itself. The other three sit on a decision threshold, and Monte Carlo
+noise in the calibration and permutations can move them either way. The Linear B positive control still passes
+(z = 8.1, p ≈ 10⁻¹³). Totals: PASS 1 (the control), FAIL 15, INCONCLUSIVE 7, LANGUAGE-LIKE 3, UNREADABLE 4,
+NOT TESTABLE 6.
 
 ## Method papers (companion repos)
 

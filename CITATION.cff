@@ -3,7 +3,7 @@ message: "If you use the Decipherment Claim Checker or its leaderboard, please c
 title: "Decipherment Claim Checker: calibrated statistical controls for proposed decipherments of undeciphered scripts"
 authors:
   - name: "Frostbyrne"
-version: "0.2.1"
+version: "0.2.3"
 date-released: "2026-12-07"
 license: MIT
 repository-code: "https://github.com/Frostbyrne/decipherment-claim-checker"
