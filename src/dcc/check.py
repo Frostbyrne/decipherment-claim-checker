@@ -20,7 +20,7 @@ significant / not beaten) | FAIL (not significant although power >= 0.8: evidenc
 INCONCLUSIVE (not significant and power < 0.8: the corpus cannot test this claim) | UNREADABLE (too few words).
 """
 import os, re, json, gzip, math, random, collections, bisect
-from .spell import spell, normalize
+from .spell import spell, normalize, respell_signs
 
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
 MINSYL = 4
@@ -80,7 +80,7 @@ def read(corpus, vmap, minsyl=MINSYL):
     for ins in corpus['inscriptions']:
         for w in ins['words']:
             if not all(s in vmap for s in w): continue
-            r = spell(''.join(normalize(vmap[s]) for s in w))
+            r = respell_signs([vmap[s] for s in w])
             if r and r.count('-') + 1 >= minsyl: types[r] += 1
     return types
 
@@ -256,7 +256,7 @@ def _runs(corpus, vmap):
 def _score(runs, vmap, lm):
     tot = n = 0
     for r in runs:
-        sy = spell(''.join(normalize(vmap[s]) for s in r)).split('-')
+        sy = (respell_signs([vmap[s] for s in r]) or '').split('-')
         tot += lm(sy); n += len(sy) + 1
     return tot / max(1, n)
 

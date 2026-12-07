@@ -15,6 +15,14 @@ class TestSpelling(unittest.TestCase):
         self.assertEqual(spell('basileus'), 'pa-si-re-u')
         self.assertEqual(spell('Knossos'), 'ko-no-so')
 
+    def test_claimed_values_do_not_merge_across_signs(self):
+        # regression for the 2026-12-07 correction (vowels merged across sign boundaries)
+        from dcc.spell import respell_signs
+        self.assertEqual(respell_signs(['ma', 'ri', 're', 'i']), 'ma-ri-re-i')
+        self.assertEqual(respell_signs(['ka', 'ri', 'in', 'i']), 'ka-ri-i-ni')
+        self.assertEqual(respell_signs(['a', 'a', 'na']), 'a-a-na')
+        self.assertEqual(respell_signs(['pj', 'a', 'n', 'ta']), 'pa-ja-ta')
+
 
 class TestData(unittest.TestCase):
     def test_corpora_load(self):

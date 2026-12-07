@@ -120,3 +120,24 @@ if __name__ == '__main__':
     for w in ['Phaistos', 'ánthrōpos', 'khalkeús', 'tripous', 'šarrum', 'karpatum', 'ḫar-tág-ga-aš',
               'Knossos', 'Amnisos', 'basileus', 'shtaltán', 'kaṯkūṯā', 'tiwad']:
         print(w, '->', spell(w))
+
+
+def respell_signs(vals):
+    """Read a word written with claimed sign values: spell each sign's value on its own, so vowels never merge
+    across sign boundaries (ka-ri-in-i stays four syllables).  Consonants ending a value (VC/CVC values such as
+    'in'), or a whole consonant-only value, are carried onto the next sign; word-finally they are dropped, as Aegean
+    spelling drops final consonants.  Returns the hyphenated syllable string, or None if unreadable.
+    (Correction 2026-12-07: earlier versions concatenated all values and re-spelled the whole string.)"""
+    out, carry = [], ''
+    for v in vals:
+        nv = normalize(v)
+        if not nv: return None
+        nv = carry + nv; carry = ''
+        m = re.search(r'([^aeiou]+)$', nv)
+        if m:
+            carry = m.group(1); nv = nv[:m.start()]
+        if not nv: continue
+        sp = spell(nv)
+        if not sp: return None
+        out.append(sp)
+    return '-'.join(out) if out else None
