@@ -9,12 +9,13 @@ ORDER = ['PASS', 'NONSPECIFIC', 'FAIL', 'INCONCLUSIVE', 'UNREADABLE']
 
 
 def claim_verdict(results):
+    """PASS/NONSPECIFIC if any test is significant; else FAIL if any adequately powered test failed (an
+    informative negative outweighs underpowered ones); else INCONCLUSIVE; UNREADABLE only if nothing was readable."""
     vs = [r['verdict'] for r in results]
-    for v in ORDER:
-        if v in vs and v in ('PASS', 'NONSPECIFIC'): return v
-    if vs and all(v == 'FAIL' for v in vs): return 'FAIL'
-    if 'FAIL' in vs and 'INCONCLUSIVE' not in vs: return 'FAIL'
-    if 'INCONCLUSIVE' in vs or 'FAIL' in vs: return 'INCONCLUSIVE'
+    if 'PASS' in vs: return 'PASS'
+    if 'NONSPECIFIC' in vs: return 'NONSPECIFIC'
+    if 'FAIL' in vs: return 'FAIL'
+    if 'INCONCLUSIVE' in vs: return 'INCONCLUSIVE'
     return 'UNREADABLE'
 
 
