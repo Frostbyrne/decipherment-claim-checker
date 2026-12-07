@@ -1,6 +1,6 @@
 # Decipherment Claim Checker
 
-Undeciphered scripts attract confident "decipherments" and few tests. **dcc** runs any proposed sign-value map through one fixed, pre-registered battery of statistical controls, calibrated on Linear B where the answer (Greek) is known. Each claim gets one of four verdicts: **PASS**, **FAIL**, **NONSPECIFIC** (unrelated languages do as well) or **INCONCLUSIVE** (the corpus is too small to tell).
+Undeciphered scripts attract confident "decipherments" and few tests. **dcc** runs any proposed sign-value map through one fixed, pre-registered battery of statistical controls, calibrated on Linear B where the answer (Greek) is known. Each claim gets one of these verdicts: **PASS**, **FAIL**, **NONSPECIFIC** (unrelated languages do as well), **LANGUAGE-LIKE** (only the non-specific likeness check is positive), **INCONCLUSIVE** (the corpus is too small to tell), **UNREADABLE**, or **NOT TESTABLE** (the claim assigns whole words, not sounds).
 
 - Site, leaderboard and in-browser demo: https://frostbyrne.github.io/decipherment-claim-checker/
 - Install: `pip install git+https://github.com/Frostbyrne/decipherment-claim-checker`
@@ -24,7 +24,7 @@ A claim file is `{"sign_values": {"AB08": "a", "A301": "na", ...}}`. Keys are th
 | lexical (≥4 syllables) | exact matches with the claimed language's lexicon beat that lexicon's own phonotactics (exact trigram null) at p < 0.05/(controls+1), **and** beat every control language | this is specific on Linear B: Greek z≈8, while all 20 unrelated lexicons stay at \|z\| ≤ 2.2 |
 | value permutation | reported only; fitted claims beat it even when false | |
 | power | P(detect \| claim true), from a Linear B/Greek-calibrated model with lexicon-size scaling (validated: 0.31 predicted vs 0.35 simulated) | a non-significant result means something only if power is high |
-| LM (optional) | readings score higher under the claimed language's syllable model than under shuffled values **and** than under 20 other languages' models | for languages with small lexicons; power comes from planted held-out words |
+| LM: language-*likeness* | readings score higher under the claimed language's syllable model than under shuffled values | **Not language-specific.** On real Linear B text with its correct values, the Hebrew and Hungarian models beat the Greek one, so a significant result is labelled LANGUAGE-LIKE and never counts as support. A non-significant result is a FAIL when real text of that size, with 20% wrong values, would look language-like at least 80% of the time (calibrated in `data/lm_power.json`: 0.55–0.8 at 30 runs, 0.6–0.95 at 60–120, ≥ 0.85 from 250) |
 
 The protocol's false-positive rate on unrelated control languages is 2 in 1,820 (Linear B calibration).
 
@@ -40,7 +40,7 @@ The protocol's false-positive rate on unrelated control languages is 2 in 1,820 
 
 Lexicons: 21 languages from Wiktionary via kaikki.org (CC BY-SA 4.0); Elamite from CDLI; and two derived target lexicons (Mycenaean Greek from Linear B, and Linear A readings). Derived lexicons are never used as controls.
 
-## Leaderboard
+## Leaderboard (v0.2: 34 claims across 7 scripts)
 
 `tools/build_leaderboard.py` runs every claim in `src/dcc/data/claims/`. To add a claim, open a pull request with a claim JSON giving citation, URL, claimed language(s) and sign values.
 

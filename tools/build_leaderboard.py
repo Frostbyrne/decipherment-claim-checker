@@ -9,13 +9,15 @@ ORDER = ['PASS', 'NONSPECIFIC', 'FAIL', 'INCONCLUSIVE', 'UNREADABLE']
 
 
 def claim_verdict(results):
-    """PASS/NONSPECIFIC if any test is significant; else FAIL if any adequately powered test failed (an
-    informative negative outweighs underpowered ones); else INCONCLUSIVE; UNREADABLE only if nothing was readable."""
-    vs = [r['verdict'] for r in results]
-    if 'PASS' in vs: return 'PASS'
-    if 'NONSPECIFIC' in vs: return 'NONSPECIFIC'
-    if 'FAIL' in vs: return 'FAIL'
-    if 'INCONCLUSIVE' in vs: return 'INCONCLUSIVE'
+    """PASS if any test passes; NONSPECIFIC if a lexical/panel test is significant but not specific; FAIL if any
+    adequately powered test failed; 'LANGUAGE-LIKE' if only the (non-specific) LM test is significant;
+    INCONCLUSIVE otherwise; UNREADABLE only if nothing was readable."""
+    vs = [(r.get('mode'), r['verdict']) for r in results]
+    if any(v == 'PASS' for _, v in vs): return 'PASS'
+    if any(v == 'NONSPECIFIC' and m != 'lm' for m, v in vs): return 'NONSPECIFIC'
+    if any(v == 'FAIL' for _, v in vs): return 'FAIL'
+    if any(v == 'NONSPECIFIC' for _, v in vs): return 'LANGUAGE-LIKE'
+    if any(v == 'INCONCLUSIVE' for _, v in vs): return 'INCONCLUSIVE'
     return 'UNREADABLE'
 
 

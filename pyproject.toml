@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "decipherment-claim-checker"
-version = "0.1.0"
+version = "0.2.0"
 description = "Calibrated statistical controls for proposed decipherments of undeciphered scripts (Linear A, Cypro-Minoan, Cretan Hieroglyphic, Proto-Elamite)"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -23,4 +23,4 @@ Source = "https://github.com/Frostbyrne/decipherment-claim-checker"
 where = ["src"]
 
 [tool.setuptools.package-data]
-dcc = ["data/corpora/*.gz", "data/lexicons/*.gz", "data/claims/*.json"]
+dcc = ["data/corpora/*.gz", "data/lexicons/*.gz", "data/claims/*.json", "data/lm_power.json"]

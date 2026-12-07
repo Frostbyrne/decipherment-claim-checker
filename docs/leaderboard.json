@@ -341,9 +341,11 @@
      "max_control_z": 0.4607309748398781,
      "alpha_bonferroni": 0.0025,
      "controls_significant": [],
-     "power": 0.35,
+     "power": 0.6641775368292513,
      "verdict": "INCONCLUSIVE",
-     "seconds": 2.4
+     "seconds": 2.4,
+     "power_planted_ideal": 0.35,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong"
     },
     {
      "mode": "lexical",
@@ -449,12 +451,14 @@
      "max_control_z": 0.3771294566463534,
      "alpha_bonferroni": 0.002631578947368421,
      "controls_significant": [],
-     "power": 1.0,
-     "verdict": "FAIL",
-     "seconds": 2.4
+     "power": 0.7385787470893113,
+     "verdict": "INCONCLUSIVE",
+     "seconds": 2.4,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong"
     }
    ],
-   "verdict": "FAIL"
+   "verdict": "INCONCLUSIVE"
   },
   {
    "id": "pd_owens_coleman2017",
@@ -883,9 +887,12 @@
      "max_control_z": 2.12961497839406,
      "alpha_bonferroni": 0.0025,
      "controls_significant": [],
-     "power": 1.0,
+     "power": 0.8146417072409813,
      "verdict": "FAIL",
-     "seconds": 6.5
+     "seconds": 6.5,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are no more language-like than shuffled values, although real text of this size would show it"
     },
     {
      "mode": "lexical",
@@ -1139,9 +1146,12 @@
      "max_control_z": 2.283231501005453,
      "alpha_bonferroni": 0.0025,
      "controls_significant": [],
-     "power": 1.0,
+     "power": 0.8376191305210573,
      "verdict": "FAIL",
-     "seconds": 6.8
+     "seconds": 6.8,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are no more language-like than shuffled values, although real text of this size would show it"
     }
    ],
    "verdict": "FAIL"
@@ -2746,12 +2756,15 @@
      "max_control_z": 3.0180480391391207,
      "alpha_bonferroni": 0.002631578947368421,
      "controls_significant": [],
-     "power": 1.0,
-     "verdict": "FAIL",
-     "seconds": 29.4
+     "power": 0.9752872272127815,
+     "verdict": "NONSPECIFIC",
+     "seconds": 29.4,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are more language-like than shuffled values, but this test cannot tell which language (calibration)"
     }
    ],
-   "verdict": "FAIL"
+   "verdict": "LANGUAGE-LIKE"
   },
   {
    "id": "indus_parpola1994",
@@ -3031,9 +3044,11 @@
      "max_control_z": 3.3047944110459677,
      "alpha_bonferroni": 0.0025,
      "controls_significant": [],
-     "power": 0.55,
+     "power": 0.7537639472550911,
      "verdict": "INCONCLUSIVE",
-     "seconds": 4.6
+     "seconds": 4.6,
+     "power_planted_ideal": 0.55,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong"
     },
     {
      "mode": "lexical",
@@ -3277,12 +3292,15 @@
      "max_control_z": 3.224467056196059,
      "alpha_bonferroni": 0.002631578947368421,
      "controls_significant": [],
-     "power": 1.0,
-     "verdict": "FAIL",
-     "seconds": 4.6
+     "power": 0.815396574171315,
+     "verdict": "NONSPECIFIC",
+     "seconds": 4.6,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are more language-like than shuffled values, but this test cannot tell which language (calibration)"
     }
    ],
-   "verdict": "FAIL"
+   "verdict": "LANGUAGE-LIKE"
   },
   {
    "id": "pd_rasmussen2010",
@@ -3541,9 +3559,12 @@
      "max_control_z": 1.7519004965254408,
      "alpha_bonferroni": 0.002631578947368421,
      "controls_significant": [],
-     "power": 1.0,
+     "power": 0.8646325247050402,
      "verdict": "FAIL",
-     "seconds": 5.8
+     "seconds": 5.8,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are no more language-like than shuffled values, although real text of this size would show it"
     },
     {
      "mode": "lexical",
@@ -3791,9 +3812,12 @@
      "max_control_z": 1.6847871180368181,
      "alpha_bonferroni": 0.0025,
      "controls_significant": [],
-     "power": 0.45,
-     "verdict": "INCONCLUSIVE",
-     "seconds": 5.9
+     "power": 0.8095643872402727,
+     "verdict": "FAIL",
+     "seconds": 5.9,
+     "power_planted_ideal": 0.45,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are no more language-like than shuffled values, although real text of this size would show it"
     }
    ],
    "verdict": "FAIL"
@@ -4231,9 +4255,12 @@
      "max_control_z": 0.7248574636428412,
      "alpha_bonferroni": 0.0025,
      "controls_significant": [],
-     "power": 0.55,
-     "verdict": "INCONCLUSIVE",
-     "seconds": 13.5
+     "power": 0.8826462900168806,
+     "verdict": "FAIL",
+     "seconds": 13.5,
+     "power_planted_ideal": 0.55,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are no more language-like than shuffled values, although real text of this size would show it"
     },
     {
      "mode": "lexical",
@@ -4477,9 +4504,12 @@
      "max_control_z": 0.6647178474904338,
      "alpha_bonferroni": 0.002631578947368421,
      "controls_significant": [],
-     "power": 1.0,
+     "power": 0.8928599959520287,
      "verdict": "FAIL",
-     "seconds": 13.6
+     "seconds": 13.6,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are no more language-like than shuffled values, although real text of this size would show it"
     }
    ],
    "verdict": "FAIL"
@@ -4742,7 +4772,10 @@
      "controls_significant": [],
      "power": 1.0,
      "verdict": "FAIL",
-     "seconds": 41.7
+     "seconds": 41.7,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are no more language-like than shuffled values, although real text of this size would show it"
     }
    ],
    "verdict": "FAIL"
@@ -4887,9 +4920,12 @@
      "max_control_z": 2.601379922751808,
      "alpha_bonferroni": 0.0025,
      "controls_significant": [],
-     "power": 1.0,
-     "verdict": "FAIL",
-     "seconds": 2.0
+     "power": 0.6545931234845532,
+     "verdict": "NONSPECIFIC",
+     "seconds": 2.0,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are more language-like than shuffled values, but this test cannot tell which language (calibration)"
     },
     {
      "mode": "lexical",
@@ -4999,12 +5035,14 @@
      "max_control_z": 2.6683504517164067,
      "alpha_bonferroni": 0.0025,
      "controls_significant": [],
-     "power": 1.0,
-     "verdict": "FAIL",
-     "seconds": 2.2
+     "power": 0.55,
+     "verdict": "INCONCLUSIVE",
+     "seconds": 2.2,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong"
     }
    ],
-   "verdict": "FAIL"
+   "verdict": "LANGUAGE-LIKE"
   },
   {
    "id": "pd_revesz2016",
@@ -5124,9 +5162,12 @@
      "max_control_z": 1.071589787390667,
      "alpha_bonferroni": 0.002631578947368421,
      "controls_significant": [],
-     "power": 1.0,
+     "power": 0.8300928652898173,
      "verdict": "FAIL",
-     "seconds": 4.4
+     "seconds": 4.4,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are no more language-like than shuffled values, although real text of this size would show it"
     }
    ],
    "verdict": "FAIL"
@@ -5234,7 +5275,10 @@
      "controls_significant": [],
      "power": 1.0,
      "verdict": "FAIL",
-     "seconds": 84.7
+     "seconds": 84.7,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are no more language-like than shuffled values, although real text of this size would show it"
     }
    ],
    "verdict": "FAIL"
@@ -5666,9 +5710,12 @@
      "max_control_z": 1.4122833458649584,
      "alpha_bonferroni": 0.0025,
      "controls_significant": [],
-     "power": 1.0,
+     "power": 0.9880138021923981,
      "verdict": "FAIL",
-     "seconds": 25.2
+     "seconds": 25.2,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are no more language-like than shuffled values, although real text of this size would show it"
     },
     {
      "mode": "lexical",
@@ -5922,9 +5969,12 @@
      "max_control_z": 1.4513002217885766,
      "alpha_bonferroni": 0.0025,
      "controls_significant": [],
-     "power": 1.0,
+     "power": 0.9535018707212396,
      "verdict": "FAIL",
-     "seconds": 26.4
+     "seconds": 26.4,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are no more language-like than shuffled values, although real text of this size would show it"
     }
    ],
    "verdict": "FAIL"
@@ -7137,12 +7187,15 @@
      "max_control_z": 2.674532793769922,
      "alpha_bonferroni": 0.002631578947368421,
      "controls_significant": [],
-     "power": 1.0,
-     "verdict": "FAIL",
-     "seconds": 103.1
+     "power": 0.9499999999999998,
+     "verdict": "NONSPECIFIC",
+     "seconds": 103.1,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are more language-like than shuffled values, but this test cannot tell which language (calibration)"
     }
    ],
-   "verdict": "FAIL"
+   "verdict": "LANGUAGE-LIKE"
   },
   {
    "id": "pd_faucounau",
@@ -7263,9 +7316,12 @@
      "max_control_z": 2.2496682116159565,
      "alpha_bonferroni": 0.002631578947368421,
      "controls_significant": [],
-     "power": 1.0,
-     "verdict": "FAIL",
-     "seconds": 3.4
+     "power": 0.7605082046057556,
+     "verdict": "NONSPECIFIC",
+     "seconds": 3.4,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are more language-like than shuffled values, but this test cannot tell which language (calibration)"
     },
     {
      "mode": "lexical",
@@ -7375,12 +7431,15 @@
      "max_control_z": 2.1056636702841067,
      "alpha_bonferroni": 0.0025,
      "controls_significant": [],
-     "power": 1.0,
-     "verdict": "FAIL",
-     "seconds": 2.9
+     "power": 0.7118924524469771,
+     "verdict": "NONSPECIFIC",
+     "seconds": 2.9,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are more language-like than shuffled values, but this test cannot tell which language (calibration)"
     }
    ],
-   "verdict": "FAIL"
+   "verdict": "LANGUAGE-LIKE"
   },
   {
    "id": "pd_shandrokha2026",
@@ -7648,9 +7707,12 @@
      "max_control_z": 0.01279735983486297,
      "alpha_bonferroni": 0.0025,
      "controls_significant": [],
-     "power": 1.0,
+     "power": 0.8146417072409813,
      "verdict": "FAIL",
-     "seconds": 4.5
+     "seconds": 4.5,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are no more language-like than shuffled values, although real text of this size would show it"
     }
    ],
    "verdict": "FAIL"
@@ -7978,9 +8040,12 @@
      "max_control_z": 1.676205999152735,
      "alpha_bonferroni": 0.002631578947368421,
      "controls_significant": [],
-     "power": 1.0,
+     "power": 0.9499999999999998,
      "verdict": "FAIL",
-     "seconds": 181.8
+     "seconds": 181.8,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are no more language-like than shuffled values, although real text of this size would show it"
     }
    ],
    "verdict": "FAIL"
@@ -8289,9 +8354,12 @@
      "max_control_z": 3.8465707890733984,
      "alpha_bonferroni": 0.0025,
      "controls_significant": [],
-     "power": 0.3,
-     "verdict": "INCONCLUSIVE",
-     "seconds": 2.9
+     "power": 0.7444474667156806,
+     "verdict": "NONSPECIFIC",
+     "seconds": 2.9,
+     "power_planted_ideal": 0.3,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are more language-like than shuffled values, but this test cannot tell which language (calibration)"
     },
     {
      "mode": "lexical",
@@ -8535,12 +8603,15 @@
      "max_control_z": 3.781696399652303,
      "alpha_bonferroni": 0.002631578947368421,
      "controls_significant": [],
-     "power": 1.0,
-     "verdict": "FAIL",
-     "seconds": 2.8
+     "power": 0.8074079541597816,
+     "verdict": "NONSPECIFIC",
+     "seconds": 2.8,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are more language-like than shuffled values, but this test cannot tell which language (calibration)"
     }
    ],
-   "verdict": "FAIL"
+   "verdict": "LANGUAGE-LIKE"
   },
   {
    "id": "rr_lxgf_meanings2026",
@@ -8989,12 +9060,14 @@
      "max_control_z": 1.0101471192924227,
      "alpha_bonferroni": 0.0025,
      "controls_significant": [],
-     "power": 1.0,
-     "verdict": "FAIL",
-     "seconds": 6.8
+     "power": 0.7825069238836477,
+     "verdict": "INCONCLUSIVE",
+     "seconds": 6.8,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong"
     }
    ],
-   "verdict": "FAIL"
+   "verdict": "INCONCLUSIVE"
   },
   {
    "id": "indus_kak1988",
@@ -9114,12 +9187,14 @@
      "max_control_z": 0.45081653326544996,
      "alpha_bonferroni": 0.002631578947368421,
      "controls_significant": [],
-     "power": 1.0,
-     "verdict": "FAIL",
-     "seconds": 16.4
+     "power": 0.7849604819759397,
+     "verdict": "INCONCLUSIVE",
+     "seconds": 16.4,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong"
     }
    ],
-   "verdict": "FAIL"
+   "verdict": "INCONCLUSIVE"
   },
   {
    "id": "la_lackadaisical2025",
@@ -9415,9 +9490,12 @@
      "max_control_z": 0.49981466760989035,
      "alpha_bonferroni": 0.0025,
      "controls_significant": [],
-     "power": 1.0,
+     "power": 0.8146417072409813,
      "verdict": "FAIL",
-     "seconds": 8.1
+     "seconds": 8.1,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are no more language-like than shuffled values, although real text of this size would show it"
     },
     {
      "mode": "lexical",
@@ -9671,9 +9749,12 @@
      "max_control_z": 0.7308619758771434,
      "alpha_bonferroni": 0.0025,
      "controls_significant": [],
-     "power": 1.0,
+     "power": 0.8376191305210573,
      "verdict": "FAIL",
-     "seconds": 8.5
+     "seconds": 8.5,
+     "power_planted_ideal": 1.0,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "reason": "readings are no more language-like than shuffled values, although real text of this size would show it"
     }
    ],
    "verdict": "FAIL"

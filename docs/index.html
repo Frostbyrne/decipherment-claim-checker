@@ -8,7 +8,7 @@ body{background:var(--surface);color:var(--ink);font:16px/1.55 system-ui,-apple-
 a{color:var(--link)} h1{font-size:1.9rem;margin-bottom:.2rem} h2{margin-top:2rem;border-bottom:1px solid var(--grid);padding-bottom:.2rem}
 .lede{color:var(--ink2);font-size:1.08rem} table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}
 th,td{border-bottom:1px solid var(--grid);padding:.35rem .5rem;text-align:left;vertical-align:top}
-.v{font-weight:600;white-space:nowrap} .PASS{color:var(--pass)} .FAIL{color:var(--fail)} .NONSPECIFIC{color:var(--ns)} .INCONCLUSIVE,.UNREADABLE{color:var(--inc)}
+.v{font-weight:600;white-space:nowrap} .PASS{color:var(--pass)} .FAIL{color:var(--fail)} .NONSPECIFIC{color:var(--ns)} .INCONCLUSIVE,.UNREADABLE,.NOT{color:var(--inc)} .LANGUAGE-LIKE{color:var(--ns)}
 code,textarea,select,input{font:13px ui-monospace,Menlo,monospace} textarea{width:100%;height:9rem;background:transparent;color:var(--ink);border:1px solid var(--grid)}
 button{padding:.4rem .9rem;font-size:.95rem;cursor:pointer} .small{color:var(--ink2);font-size:.85rem} pre{white-space:pre-wrap;border:1px solid var(--grid);padding:.6rem}
 details{margin:.2rem 0}
@@ -17,7 +17,7 @@ details{margin:.2rem 0}
 <p class="lede">Proposed decipherments of undeciphered scripts are easy to make and hard to test. This open tool runs any claimed
 sign-value map through one fixed, pre-registered battery of statistical controls, calibrated on Linear B where the answer is known,
 and reports whether the claim <b>passes</b>, <b>fails</b>, is <b>nonspecific</b> (unrelated languages do as well), or is
-<b>inconclusive</b> (the corpus is too small to tell). Below: every claim we could collect, scored the same way.</p>
+<b>inconclusive</b> (the corpus is too small to tell). Claims that assign whole words rather than sounds are listed as <b>not testable</b>. Below: every claim we could collect, scored the same way.</p>
 <p class="small">Install: <code>pip install git+https://github.com/Frostbyrne/decipherment-claim-checker</code> · then
 <code>dcc check --corpus linear_a --map claim.json --lang Akkadian</code> · Source, data and method:
 <a href="https://github.com/Frostbyrne/decipherment-claim-checker">GitHub</a>.</p>
@@ -38,9 +38,11 @@ and reports whether the claim <b>passes</b>, <b>fails</b>, is <b>nonspecific</b>
   its known values against a Greek lexicon, including how the signal shrinks with lexicon size. The model predicts 0.31
   where direct simulation gives 0.35. A non-significant result with power ≥ 0.8 is a <b>FAIL</b>. With lower power it is
   <b>INCONCLUSIVE</b>, which is not evidence either way.</li>
-<li><b>Language-model test</b>, used where a claim targets a language with only a small open lexicon (e.g. Elamite). Readings are
-  scored by the language's syllable model against shuffled value maps and against 20 other languages' models. Power is measured
-  by planting genuine held-out words of that language.</li>
+<li><b>Language-model test.</b> This is a language-<i>likeness</i> check, not language identification. Readings are scored by the claimed language's
+  syllable model and compared with readings under shuffled value maps. Calibration showed that this test <b>cannot identify a language</b>:
+  on real Linear B text with its correct values, the Hebrew and Hungarian models beat the Greek one. So a significant result is reported as
+  <span class="v LANGUAGE-LIKE">LANGUAGE-LIKE</span> (not evidence for the claimed language). A non-significant result is a <b>FAIL</b> only
+  when real text of the same size, with 20% of its values wrong, would have looked language-like at least 80% of the time.</li>
 </ol>
 <p class="small">The protocol's false-positive rate on unrelated control languages is 2 in 1,820 tests in the Linear B calibration.
 Calibration and full method: <a href="https://frostbyrne.github.io/linear-a-tested/">Linear A, tested</a>.</p>
@@ -85,7 +87,7 @@ async function boot(){
   const s=document.createElement('script'); s.src='https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js';
   await new Promise(r=>{s.onload=r;document.head.appendChild(s)});
   py=await loadPyodide(); await py.loadPackage('micropip');
-  await py.runPythonAsync(`import micropip\nawait micropip.install('${new URL('decipherment_claim_checker-0.1.0-py3-none-any.whl',location.href)}')\nimport dcc`);
+  await py.runPythonAsync(`import micropip\nawait micropip.install('${new URL('decipherment_claim_checker-0.2.0-py3-none-any.whl',location.href)}')\nimport dcc`);
   const lists=py.runPython('import json, dcc; json.dumps([dcc.corpora(), dcc.lexicons()])');
   const [cs,ls]=JSON.parse(lists);
   document.getElementById('corpus').innerHTML=cs.filter(c=>c!=='linear_b_words').map(c=>`<option>${c}</option>`).join('');

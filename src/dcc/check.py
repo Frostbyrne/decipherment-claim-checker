@@ -321,15 +321,18 @@ def check_lm(corpus, vmap, lang, nperm=1000, seed=20261207, controls=None, nperm
             p_ = vv[:]; rng.shuffle(p_); nl.append(_score(rr, dict(zip(ks, p_)), lm_tr))
         det += (sum(1 for x in nl if x >= o) + 1) / 101 < 0.05
     rep['power_planted_ideal'] = det / 20     # best case: clean dictionary words, perfectly correct values
-    rep['power'] = lm_power(len(runs), len(words))
-    rep['power_basis'] = 'calibrated on real Linear B text (Greek), full decision rule, 20% of values wrong' if rep['power'] is not None else 'planted (no calibration table)'
-    if rep['power'] is None: rep['power'] = rep['power_planted_ideal']
-    sig = rep['p'] < rep['alpha_bonferroni']
-    beats = z is not None and (not zc or z > max(zc))
-    if sig and beats: rep['verdict'] = 'PASS'
-    elif sig: rep['verdict'] = 'NONSPECIFIC'
-    elif rep['power'] >= 0.8: rep['verdict'] = 'FAIL'
-    else: rep['verdict'] = 'INCONCLUSIVE'
+    pw = lm_power(len(runs), len(words))
+    rep['power'] = pw if pw is not None else rep['power_planted_ideal']
+    rep['power_basis'] = ('language-likeness power on real Linear B text with 20% of values wrong' if pw is not None else 'planted (no calibration table)')
+    # The LM test is NOT language-specific (calibration: on real Greek text, Hebrew and Hungarian models beat the Greek
+    # model), so it can never confirm a language.  It is a language-likeness check: readings of real text under a
+    # largely correct key should beat shuffled values.
+    if rep['p'] < 0.05:
+        rep['verdict'] = 'NONSPECIFIC'; rep['reason'] = 'readings are more language-like than shuffled values, but this test cannot tell which language (calibration)'
+    elif rep['power'] >= 0.8:
+        rep['verdict'] = 'FAIL'; rep['reason'] = 'readings are no more language-like than shuffled values, although real text of this size would show it'
+    else:
+        rep['verdict'] = 'INCONCLUSIVE'
     return rep
 
 
