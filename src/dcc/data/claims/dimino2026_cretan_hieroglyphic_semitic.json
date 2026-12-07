@@ -1,0 +1,24 @@
+{
+ "id": "dimino2026_cretan_hieroglyphic_semitic",
+ "script": "Cretan Hieroglyphic",
+ "corpus": "cretan_hieroglyphic",
+ "kind": "claim",
+ "quality": "repository (kaphtor, commit ced0671)",
+ "citation": "Di Mino, T. (2026) kaphtor: Cretan Hieroglyphic sign values (data/linear-a/cretan-hieroglyphic/cretan_hieroglyphic_sign_values.json); values the author does not mark REJECTED",
+ "url": "https://github.com/plasma-ai/kaphtor",
+ "claimed_language": "Central Semitic (as for Linear A)",
+ "languages": [
+  "Akkadian",
+  "Aramaic",
+  "Hebrew",
+  "Syriac",
+  "Ugaritic",
+  "ProtoSemitic",
+  "LinearA_readings"
+ ],
+ "modes": [
+  "lexical",
+  "lm"
+ ],
+ "sign_values": {}
+}
