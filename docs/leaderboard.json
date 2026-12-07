@@ -9846,6 +9846,229 @@
     }
    ],
    "verdict": "UNREADABLE"
+  },
+  {
+   "id": "reference_linear_b_true_decipherment",
+   "script": "Linear B",
+   "corpus": "linear_b",
+   "kind": "reference",
+   "quality": "positive control (known decipherment)",
+   "citation": "Ventris & Chadwick (1953, 1973): Linear B is Greek. Positive control: the checker must PASS this.",
+   "url": "",
+   "languages": [
+    "AncientGreek"
+   ],
+   "claimed_language": null,
+   "n_values": 89,
+   "results": [
+    {
+     "mode": "lexical",
+     "language": "AncientGreek",
+     "minsyl": 4,
+     "n_readable_types": 2134,
+     "n_mapped_signs": 73,
+     "lexicon_size": 32294,
+     "alpha_bonferroni": 0.002173913043478261,
+     "K": 88,
+     "null_mean": 46.48600459291413,
+     "z": 8.169126694172556,
+     "p": 8.986813086292597e-14,
+     "hits": [
+      "a-i-ke-u",
+      "a-ka-me-ne",
+      "a-ka-re-u",
+      "a-ke-ra-te",
+      "a-ke-re-mo",
+      "a-ke-re-se",
+      "a-ke-re-u",
+      "a-ke-te-re",
+      "a-ki-re-u",
+      "a-ma-ru-to",
+      "a-na-ka-te",
+      "a-na-ki-ti",
+      "a-ne-u-te",
+      "a-pa-to-re",
+      "a-pa-u-ro",
+      "a-pi-a-ro",
+      "a-pi-ko-to",
+      "a-pi-o-to",
+      "a-po-te-ro-te",
+      "a-sa-mi-to",
+      "a-ta-ra-ke",
+      "de-de-me-no",
+      "de-do-me-na",
+      "de-ka-sa-to",
+      "di-da-ka-re",
+      "di-pe-te-ra",
+      "du-ru-to-mo",
+      "e-ke-na-to",
+      "e-ke-se-si",
+      "e-ke-ta-i",
+      "e-ko-me-ne",
+      "e-ko-me-no",
+      "e-pe-to-i",
+      "e-pi-ke-re",
+      "e-pi-zo-ta",
+      "e-re-pa-te",
+      "e-re-pa-to",
+      "e-re-u-te-ra",
+      "e-re-u-te-re",
+      "e-re-u-te-ro",
+      "e-ru-ta-ra",
+      "e-ru-to-ro",
+      "e-te-re-ta",
+      "e-u-ka-ri",
+      "e-u-ko-me",
+      "e-u-ko-me-no",
+      "e-u-me-ne",
+      "i-e-re-u",
+      "i-pe-ra-ta",
+      "ka-na-po-to"
+     ],
+     "controls": {
+      "Akkadian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Aramaic": {
+       "K": 0,
+       "null_mean": 0.29229174488913234,
+       "z": -0.596484483405731,
+       "p": 0.9999999999999999
+      },
+      "Basque": {
+       "K": 2,
+       "null_mean": 1.9883114479446462,
+       "z": 0.010871439572137835,
+       "p": 0.6493936540460552
+      },
+      "Egyptian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Elamite": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Etruscan": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Georgian": {
+       "K": 3,
+       "null_mean": 3.5289132942567125,
+       "z": -0.29967308059257775,
+       "p": 0.7018331187235108
+      },
+      "Hebrew": {
+       "K": 4,
+       "null_mean": 2.3397639623299504,
+       "z": 1.2248368279551742,
+       "p": 0.1870869729784682
+      },
+      "Hittite": {
+       "K": 1,
+       "null_mean": 0.4677157388533223,
+       "z": 1.0667946285086845,
+       "p": 0.4677157388533223
+      },
+      "Hungarian": {
+       "K": 8,
+       "null_mean": 10.811847465935925,
+       "z": -0.982104074095012,
+       "p": 0.8803616301832836
+      },
+      "Hurrian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Luwian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Nahuatl": {
+       "K": 1,
+       "null_mean": 1.5562107513371988,
+       "z": -0.5428042027623079,
+       "p": 0.8492203260999439
+      },
+      "OldGeorgian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "OldPersian": {
+       "K": 1,
+       "null_mean": 0.2783615963579198,
+       "z": 1.610108561641894,
+       "p": 0.2783615963579198
+      },
+      "ProtoSemitic": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "RapaNui": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Sanskrit": {
+       "K": 6,
+       "null_mean": 3.393125480573049,
+       "z": 1.6240832587714036,
+       "p": 0.09872592813129874
+      },
+      "Sumerian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Syriac": {
+       "K": 1,
+       "null_mean": 0.43342405839906306,
+       "z": 1.0576791747072807,
+       "p": 0.4129947726178535
+      },
+      "Tamil": {
+       "K": 10,
+       "null_mean": 5.143790812870062,
+       "z": 2.633901468673114,
+       "p": 0.014363977744189077
+      },
+      "Ugaritic": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      }
+     },
+     "max_control_z": 2.633901468673114,
+     "controls_significant": [],
+     "perm_null_mean": 5.48,
+     "p_perm": 0.0196078431372549,
+     "power": 0.92125,
+     "verdict": "PASS",
+     "seconds": 162.9
+    }
+   ],
+   "verdict": "PASS"
   }
  ]
 }

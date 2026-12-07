@@ -17,7 +17,7 @@ details{margin:.2rem 0}
 <p class="lede">Proposed decipherments of undeciphered scripts are easy to make and hard to test. This open tool runs any claimed
 sign-value map through one fixed, pre-registered battery of statistical controls, calibrated on Linear B where the answer is known,
 and reports whether the claim <b>passes</b>, <b>fails</b>, is <b>nonspecific</b> (unrelated languages do as well), or is
-<b>inconclusive</b> (the corpus is too small to tell). Claims that assign whole words rather than sounds are listed as <b>not testable</b>. Below: every claim we could collect, scored the same way.</p>
+<b>inconclusive</b> (the corpus is too small to tell). Claims that assign whole words rather than sounds are listed as <b>not testable</b>. Below: every claim we could collect, scored the same way, together with a <b>positive control</b>. Linear B read with its known values is claimed as Greek, and the checker passes it (z = 8.2, p ≈ 10<sup>−13</sup>), so a FAIL is not a foregone conclusion.</p>
 <p class="small">Install: <code>pip install git+https://github.com/Frostbyrne/decipherment-claim-checker</code> · then
 <code>dcc check --corpus linear_a --map claim.json --lang Akkadian</code> · Source, data and method:
 <a href="https://github.com/Frostbyrne/decipherment-claim-checker">GitHub</a>.</p>
@@ -87,7 +87,7 @@ async function boot(){
   const s=document.createElement('script'); s.src='https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js';
   await new Promise(r=>{s.onload=r;document.head.appendChild(s)});
   py=await loadPyodide(); await py.loadPackage('micropip');
-  await py.runPythonAsync(`import micropip\nawait micropip.install('${new URL('decipherment_claim_checker-0.2.0-py3-none-any.whl',location.href)}')\nimport dcc`);
+  await py.runPythonAsync(`import micropip\nawait micropip.install('${new URL('decipherment_claim_checker-0.2.1-py3-none-any.whl',location.href)}')\nimport dcc`);
   const lists=py.runPython('import json, dcc; json.dumps([dcc.corpora(), dcc.lexicons()])');
   const [cs,ls]=JSON.parse(lists);
   document.getElementById('corpus').innerHTML=cs.filter(c=>c!=='linear_b_words').map(c=>`<option>${c}</option>`).join('');
