@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use the Decipherment Claim Checker or its leaderboard, please cite it as below, and cite the corpora and claims it uses."
+title: "Decipherment Claim Checker: calibrated statistical controls for proposed decipherments of undeciphered scripts"
+authors:
+  - name: "Frostbyrne"
+version: "0.2.1"
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/Frostbyrne/decipherment-claim-checker"
+url: "https://frostbyrne.github.io/decipherment-claim-checker/"
+identifiers:
+  - type: swh
+    value: "swh:1:snp:1e1abf3a771e7bd1ee743c92d2e9666789196a79"
+    description: "Software Heritage snapshot (v0.1); later snapshots are listed at archive.softwareheritage.org"
+keywords: [decipherment, Linear A, Proto-Elamite, Cypro-Minoan, Cretan Hieroglyphic, Phaistos Disc, Indus script, Rongorongo, statistics]

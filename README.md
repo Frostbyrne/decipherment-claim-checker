@@ -48,4 +48,16 @@ Lexicons: 21 languages from Wiktionary via kaikki.org (CC BY-SA 4.0); Elamite fr
 
 [Linear A](https://github.com/Frostbyrne/linear-a-tested) · [Proto-Elamite](https://github.com/Frostbyrne/proto-elamite-tested) · [Rongorongo](https://github.com/Frostbyrne/rongorongo-tested) · [Indus](https://github.com/Frostbyrne/indus-feasibility-seals) · [Cypro-Minoan](https://github.com/Frostbyrne/cypro-minoan-tested) · [Cretan Hieroglyphic](https://github.com/Frostbyrne/cretan-hieroglyphic-tested)
 
+## Archived (Software Heritage)
+
+| repository | SWHID |
+|---|---|
+| decipherment-claim-checker | swh:1:snp:1e1abf3a771e7bd1ee743c92d2e9666789196a79 |
+| linear-a-tested | swh:1:snp:eee98c298127d8708537995fe483907d09f7f119 |
+| proto-elamite-tested | swh:1:snp:a537d2e6b25201ec80c965a9872c317c6f757050 |
+| rongorongo-tested | swh:1:snp:b16b236c183f519a4b53e683e1c2c65534ea328c |
+| indus-feasibility-seals | swh:1:snp:586972faa07dd6d0e8983b8c4756de9212a02a51 |
+| cypro-minoan-tested | swh:1:snp:89c4de6009178b6a73706fae245ef85915fc65e4 |
+| cretan-hieroglyphic-tested | swh:1:snp:bd28828f385b736df16e37a4cdcf7c63faa512cd |
+
 Built with AI assistance (Claude). Code MIT; data under the licences above.
