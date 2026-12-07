@@ -1,0 +1,22 @@
+{
+ "id": "pd_12aiko55_gluwian2026",
+ "script": "Phaistos Disc",
+ "citation": "12aiko55, 'Statistical Analysis of the Phaistos Disc: A Computational Methodology for Phonetic Key Evaluation' (GitHub 12aiko55/phaistos-disc-analysis, PAPER_EN.md §3.3, phaistos_achterberg_arena.py G_LUWIAN; Zenodo metadata in .zenodo.json), 2026.",
+ "url": "https://github.com/12aiko55/phaistos-disc-analysis",
+ "language": "Luwian (Luwian hieroglyphic vocabulary, Hawkins 2000 / Melchert 2003)",
+ "licence": "MIT",
+ "numbering": "Ambiguous: PAPER_EN.md §2.2/§3.3 says these are 'Achterberg phonetic system numbers - not the same as Evans/Godart' (e.g. 'Achterberg #36 != Evans #36 VINE'), but phaistos_achterberg_arena.py says 'Sign numbers are Evans/Godart canonical' and §7.15.2 lists them beside Evans frequencies (#02 19x, #07 18x, #12 17x ...). Recorded under PD keys as given; no concordance supplied.",
+ "sign_values": {
+  "PD02": "za",
+  "PD36": "wa",
+  "PD11": "tar",
+  "PD22": "ha",
+  "PD07": "ti",
+  "PD29": "na",
+  "PD06": "an",
+  "PD12": "zi",
+  "PD45": "tiwa",
+  "PD01": "i"
+ },
+ "notes": "single short text (~241 tokens, 45 sign types): low statistical power. Repo author's own 10-sign key, labelled 'G_LUWIAN (Achterberg 2004)' in code but described in the paper as derived from Hawkins/Melchert Luwian vocabulary; it disagrees with the Achterberg/Woudhuizen values (e.g. PD02 za vs a, PD12 zi vs tu), so it is NOT Achterberg's key. Paper admits 'G_LUWIAN was constructed with knowledge of disc statistics'. Source quality: repo/Zenodo preprint (low)."
+}

@@ -1,0 +1,28 @@
+{
+ "id": "pd_faucounau",
+ "script": "Phaistos Disc",
+ "citation": "J. Faucounau, Le déchiffrement du Disque de Phaistos: preuves et conséquences, Paris: L'Harmattan, 1999 (first announced 1975); values here as quoted on English Wikipedia 'Phaistos Disc decipherment claims' (section 'Proto-Ionic').",
+ "url": "https://en.wikipedia.org/wiki/Phaistos_Disc_decipherment_claims",
+ "language": "proto-Ionic Greek (syllabic script with some consonant signs)",
+ "licence": "Wikipedia text CC BY-SA 4.0; book not stated",
+ "numbering": "Evans PD01-45",
+ "sign_values": {
+  "PD02": "ka",
+  "PD12": "s",
+  "PD13": "(a)r",
+  "PD01": "ko",
+  "PD18": "syo",
+  "PD24": "pa",
+  "PD40": "yi",
+  "PD29": "a",
+  "PD45": "ri",
+  "PD07": "o",
+  "PD34": "mo",
+  "PD04": "læ",
+  "PD33": "to",
+  "PD27": "te",
+  "PD44": "tmæ",
+  "PD08": "næ"
+ },
+ "notes": "single short text (~241 tokens, 45 sign types): low statistical power. Only PD12 = s is stated explicitly (Wikipedia: Duhoux 2000 'sceptical about the consonantal sign s (D12)'). All other values are derived by me by aligning Faucounau's quoted opening 'ka-s (a)r-ko-syo / pa-yi-s / a-ri-o / a-a-mo / ka-s læ-yi-to / te-ri-o-s / te-tmæ-næ' with the Evans transcription of A1-A7 (02-12-13-01-18 / 24-40-12 / 29-45-07 / 29-29-34 / 02-12-04-40-33 / 27-45-07-12 / 27-44-08); alignment is internally consistent across all repeats (02=ka x2, 12=s x4, 29=a x3, 40=yi x2, 45=ri x2, 07=o x2, 27=te x2). Faucounau reads side A first, from the rim inwards. His Anistoriton article (2000/2001, archived) gives no sign table; it states only negatives (sign 25 cannot be NA, sign 26 cannot be KE). Full 45-sign table is in the 1999 book (not accessed). Source quality: book via Wikipedia + my alignment (low-medium)."
+}
