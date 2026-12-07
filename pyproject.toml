@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "decipherment-claim-checker"
+version = "0.1.0"
+description = "Calibrated statistical controls for proposed decipherments of undeciphered scripts (Linear A, Cypro-Minoan, Cretan Hieroglyphic, Proto-Elamite)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT (code); bundled data under source licences, see DATA_LICENSES.md"}
+authors = [{name = "Frostbyrne"}]
+keywords = ["decipherment", "linear-a", "undeciphered-scripts", "statistics", "epigraphy"]
+
+[project.scripts]
+dcc = "dcc.cli:main"
+
+[project.urls]
+Homepage = "https://frostbyrne.github.io/decipherment-claim-checker/"
+Source = "https://github.com/Frostbyrne/decipherment-claim-checker"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+dcc = ["data/corpora/*.gz", "data/lexicons/*.gz", "data/claims/*.json"]

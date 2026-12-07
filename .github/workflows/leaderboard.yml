@@ -1,0 +1,34 @@
+name: leaderboard
+on:
+  workflow_dispatch:
+    inputs:
+      claims:
+        description: "space-separated claim ids (empty = all)"
+        default: ""
+jobs:
+  shard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      max-parallel: 2
+      fail-fast: false
+      matrix:
+        shard: [0, 1]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: run shard
+        run: |
+          ids="${{ github.event.inputs.claims }}"
+          if [ -z "$ids" ]; then ids=$(ls src/dcc/data/claims | sed 's/.json$//' | sort); fi
+          mine=$(echo $ids | tr ' ' '\n' | awk -v s=${{ matrix.shard }} 'NR%2==s' | tr '\n' ' ')
+          echo "shard ${{ matrix.shard }}: $mine"
+          rm -f docs/leaderboard.json
+          NPERM=300 python -I tools/build_leaderboard.py $mine > shard.log 2>&1 || true
+          mkdir -p out && cp docs/leaderboard.json out/shard${{ matrix.shard }}.json 2>/dev/null || true; cp shard.log out/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ matrix.shard }}
+          path: out/

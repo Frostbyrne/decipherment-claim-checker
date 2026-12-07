@@ -1,0 +1,51 @@
+# Decipherment Claim Checker
+
+Undeciphered scripts attract confident "decipherments" and few tests. **dcc** runs any proposed sign-value map through one fixed, pre-registered battery of statistical controls, calibrated on Linear B where the answer (Greek) is known. Each claim gets one of four verdicts: **PASS**, **FAIL**, **NONSPECIFIC** (unrelated languages do as well) or **INCONCLUSIVE** (the corpus is too small to tell).
+
+- Site, leaderboard and in-browser demo: https://frostbyrne.github.io/decipherment-claim-checker/
+- Install: `pip install git+https://github.com/Frostbyrne/decipherment-claim-checker`
+
+```bash
+dcc list
+dcc check --corpus linear_a --map my_claim.json --lang Akkadian           # lexical test
+dcc check --corpus proto_elamite --map desset.json --lang Elamite --mode lm  # language-model test
+```
+
+A claim file is `{"sign_values": {"AB08": "a", "A301": "na", ...}}`. Keys are the bundled corpus's sign IDs:
+- Linear A: AB/A numbers.
+- Cypro-Minoan: CM numbers (Olivier).
+- Cretan Hieroglyphic: CH numbers (CHIC).
+- Proto-Elamite: M numbers.
+
+## What it tests
+
+| test | what passes | why |
+|---|---|---|
+| lexical (≥4 syllables) | exact matches with the claimed language's lexicon beat that lexicon's own phonotactics (exact trigram null) at p < 0.05/(controls+1), **and** beat every control language | this is specific on Linear B: Greek z≈8, while all 20 unrelated lexicons stay at \|z\| ≤ 2.2 |
+| value permutation | reported only; fitted claims beat it even when false | |
+| power | P(detect \| claim true), from a Linear B/Greek-calibrated model with lexicon-size scaling (validated: 0.31 predicted vs 0.35 simulated) | a non-significant result means something only if power is high |
+| LM (optional) | readings score higher under the claimed language's syllable model than under shuffled values **and** than under 20 other languages' models | for languages with small lexicons; power comes from planted held-out words |
+
+The protocol's false-positive rate on unrelated control languages is 2 in 1,820 (Linear B calibration).
+
+## Bundled data
+
+| corpus | source | licence |
+|---|---|---|
+| Linear A | lineara.xyz (GORILA), with the AB21/22 fix of Tsirkas 2026 | CC0 derivative |
+| Cypro-Minoan | Corazza et al. 2022 | CC BY-NC 4.0 |
+| Cretan Hieroglyphic | CHIC via plasma-ai/kaphtor | CC BY 4.0 |
+| Proto-Elamite | CDLI | CDLI terms |
+| Linear B (calibration) | DĀMOS | CC BY-NC-SA 4.0 |
+
+Lexicons: 21 languages from Wiktionary via kaikki.org (CC BY-SA 4.0); Elamite from CDLI; and two derived target lexicons (Mycenaean Greek from Linear B, and Linear A readings). Derived lexicons are never used as controls.
+
+## Leaderboard
+
+`tools/build_leaderboard.py` runs every claim in `src/dcc/data/claims/`. To add a claim, open a pull request with a claim JSON giving citation, URL, claimed language(s) and sign values.
+
+## Method papers (companion repos)
+
+[Linear A](https://github.com/Frostbyrne/linear-a-tested) · [Proto-Elamite](https://github.com/Frostbyrne/proto-elamite-tested) · [Rongorongo](https://github.com/Frostbyrne/rongorongo-tested) · [Indus](https://github.com/Frostbyrne/indus-feasibility-seals) · [Cypro-Minoan](https://github.com/Frostbyrne/cypro-minoan-tested) · [Cretan Hieroglyphic](https://github.com/Frostbyrne/cretan-hieroglyphic-tested)
+
+Built with AI assistance (Claude). Code MIT; data under the licences above.

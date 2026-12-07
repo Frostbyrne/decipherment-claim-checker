@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Decipherment Claim Checker</title>
+<style>
+:root{--surface:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--grid:#e4e3df;--link:#1f63b8;--pass:#008300;--fail:#e34948;--inc:#8a8984;--ns:#eda100}
+@media (prefers-color-scheme: dark){:root{--surface:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--grid:#3a3936;--link:#7fb2f0;--pass:#0ca30c;--fail:#e66767;--ns:#c98500}}
+body{background:var(--surface);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;max-width:1000px;margin:2rem auto;padding:0 1rem}
+a{color:var(--link)} h1{font-size:1.9rem;margin-bottom:.2rem} h2{margin-top:2rem;border-bottom:1px solid var(--grid);padding-bottom:.2rem}
+.lede{color:var(--ink2);font-size:1.08rem} table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}
+th,td{border-bottom:1px solid var(--grid);padding:.35rem .5rem;text-align:left;vertical-align:top}
+.v{font-weight:600;white-space:nowrap} .PASS{color:var(--pass)} .FAIL{color:var(--fail)} .NONSPECIFIC{color:var(--ns)} .INCONCLUSIVE,.UNREADABLE{color:var(--inc)}
+code,textarea,select,input{font:13px ui-monospace,Menlo,monospace} textarea{width:100%;height:9rem;background:transparent;color:var(--ink);border:1px solid var(--grid)}
+button{padding:.4rem .9rem;font-size:.95rem;cursor:pointer} .small{color:var(--ink2);font-size:.85rem} pre{white-space:pre-wrap;border:1px solid var(--grid);padding:.6rem}
+details{margin:.2rem 0}
+</style></head><body>
+<h1>Decipherment Claim Checker</h1>
+<p class="lede">Proposed decipherments of undeciphered scripts are easy to make and hard to test. This open tool runs any claimed
+sign-value map through one fixed, pre-registered battery of statistical controls, calibrated on Linear B where the answer is known,
+and reports whether the claim <b>passes</b>, <b>fails</b>, is <b>nonspecific</b> (unrelated languages do as well), or is
+<b>inconclusive</b> (the corpus is too small to tell). Below: every claim we could collect, scored the same way.</p>
+<p class="small">Install: <code>pip install git+https://github.com/Frostbyrne/decipherment-claim-checker</code> · then
+<code>dcc check --corpus linear_a --map claim.json --lang Akkadian</code> · Source, data and method:
+<a href="https://github.com/Frostbyrne/decipherment-claim-checker">GitHub</a>.</p>
+
+<h2>Leaderboard</h2>
+<div id="board">Loading…</div>
+
+<h2>How a claim is scored</h2>
+<ol>
+<li><b>One reading rule for everyone.</b> A word's claimed sound values are joined and written in fixed CV
+  syllabic spelling (Linear B conventions); every comparison lexicon is rendered by the same rule.</li>
+<li><b>Lexical test.</b> We count distinct readings of four or more syllables that are words of the claimed language (K). This is scored against
+  pseudo-lexicons with the language's own sound patterns (exact null) and against shuffled value maps.</li>
+<li><b>Specificity.</b> The same test is run with 20 unrelated languages as controls, and the claimed language must beat all of them
+  at a Bonferroni-corrected threshold. The lenient alternatives fail this check: on Linear B (Greek), consonant-root
+  matching makes Aramaic, Akkadian and Basque look "significant".</li>
+<li><b>Power.</b> This is the chance the test would detect the claim if it were true. It comes from a model calibrated on Linear B read with
+  its known values against a Greek lexicon, including how the signal shrinks with lexicon size. The model predicts 0.31
+  where direct simulation gives 0.35. A non-significant result with power ≥ 0.8 is a <b>FAIL</b>. With lower power it is
+  <b>INCONCLUSIVE</b>, which is not evidence either way.</li>
+<li><b>Language-model test</b>, used where a claim targets a language with only a small open lexicon (e.g. Elamite). Readings are
+  scored by the language's syllable model against shuffled value maps and against 20 other languages' models. Power is measured
+  by planting genuine held-out words of that language.</li>
+</ol>
+<p class="small">The protocol's false-positive rate on unrelated control languages is 2 in 1,820 tests in the Linear B calibration.
+Calibration and full method: <a href="https://frostbyrne.github.io/linear-a-tested/">Linear A, tested</a>.</p>
+
+<h2>Try it in your browser</h2>
+<p class="small">This runs the real package in your browser (Pyodide), on your machine. A quick run uses 5 control languages; the leaderboard uses all of them.</p>
+<label>Corpus <select id="corpus"></select></label>
+<label>Claimed language <select id="lang"></select></label>
+<label>Mode <select id="mode"><option>lexical</option><option>lm</option></select></label>
+<p><textarea id="map">{"AB08": "a", "AB59": "ta", "AB28": "i", "AB03": "pa", "AB05": "to"}</textarea></p>
+<button id="run">Run check</button> <span id="status" class="small"></span>
+<pre id="out"></pre>
+
+<h2>Credits</h2>
+<p class="small">Corpora:
+<ul class="small">
+<li>Linear A: lineara.xyz (GORILA), with the AB21/AB22 correction of Tsirkas 2026.</li>
+<li>Cypro-Minoan: Corazza, Tamburini, Valério &amp; Ferrara 2022 (CC BY-NC).</li>
+<li>Cretan Hieroglyphic: CHIC via plasma-ai/kaphtor (CC BY).</li>
+<li>Proto-Elamite: CDLI.</li>
+<li>Linear B: DĀMOS (CC BY-NC-SA).</li>
+<li>Lexicons: Wiktionary via kaikki.org (CC BY-SA).</li>
+<li>Elamite: CDLI.</li>
+</ul>
+<p class="small">Claims are listed with their sources. Built with AI assistance (Claude). Code is MIT; data is under source licences.</p>
+
+<script>
+const V=v=>`<span class="v ${v}">${v}</span>`;
+fetch('leaderboard.json').then(r=>r.json()).then(d=>{
+  const rows=d.claims.sort((a,b)=>(a.kind>b.kind)-(a.kind<b.kind)||a.script.localeCompare(b.script));
+  let h=`<p class="small">Generated ${d.generated}. One row per claim; expand for every language and mode tested.</p><table><thead><tr><th>Claim</th><th>Script</th><th>Claimed language</th><th>Source type</th><th>Verdict</th></tr></thead><tbody>`;
+  for(const c of rows){
+    const det=c.results.map(r=>`<tr><td>${r.language}</td><td>${r.mode}</td><td>${V(r.verdict)}</td><td>${r.K!=null?`K=${r.K} vs ${(+r.null_mean).toFixed(2)} expected`:(r.z!=null?`z=${(+r.z).toFixed(2)}`:'')}</td><td>${r.p!=null?`p=${(+r.p).toExponential(1)}`:''}</td><td>${r.power!=null?`power ${(+r.power).toFixed(2)}`:''}</td><td>${r.max_control_z!=null?`best control z ${(+r.max_control_z).toFixed(1)}`:''}</td><td class="small">${r.reason||''}</td></tr>`).join('');
+    h+=`<tr><td><details><summary>${c.id}</summary><div class="small">${c.citation} ${c.url?`<a href="${c.url}">link</a>`:''} · ${c.n_values} sign values</div><table>${det}</table></details></td><td>${c.script}</td><td>${(c.languages||[]).join(', ')}</td><td class="small">${c.kind==='reference'?'reference (calibration)':c.quality}</td><td>${V(c.verdict)}</td></tr>`;
+  }
+  document.getElementById('board').innerHTML=h+'</tbody></table>';
+}).catch(e=>document.getElementById('board').textContent='leaderboard.json not found: '+e);
+
+let py=null;
+async function boot(){
+  document.getElementById('status').textContent='loading Python (first run ~20 s)…';
+  const s=document.createElement('script'); s.src='https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js';
+  await new Promise(r=>{s.onload=r;document.head.appendChild(s)});
+  py=await loadPyodide(); await py.loadPackage('micropip');
+  await py.runPythonAsync(`import micropip\nawait micropip.install('${new URL('decipherment_claim_checker-0.1.0-py3-none-any.whl',location.href)}')\nimport dcc`);
+  const lists=py.runPython('import json, dcc; json.dumps([dcc.corpora(), dcc.lexicons()])');
+  const [cs,ls]=JSON.parse(lists);
+  document.getElementById('corpus').innerHTML=cs.filter(c=>c!=='linear_b_words').map(c=>`<option>${c}</option>`).join('');
+  document.getElementById('lang').innerHTML=ls.map(c=>`<option ${c==='AncientGreek'?'selected':''}>${c}</option>`).join('');
+  document.getElementById('status').textContent='ready';
+}
+document.getElementById('run').onclick=async()=>{
+  if(!py) await boot();
+  document.getElementById('status').textContent='running…';
+  py.globals.set('MAP',document.getElementById('map').value);
+  py.globals.set('CORP',document.getElementById('corpus').value);
+  py.globals.set('LANG',document.getElementById('lang').value);
+  py.globals.set('MODE',document.getElementById('mode').value);
+  const out=await py.runPythonAsync(`
+import json
+from dcc.check import check_lexical, check_lm, load_corpus
+m=json.loads(MAP); m=m.get('sign_values',m)
+ctl=['Basque','Tamil','Nahuatl','Georgian','Hebrew']
+r=(check_lexical(load_corpus(CORP),m,LANG,controls=ctl,nperm=50) if MODE=='lexical' else check_lm(load_corpus(CORP),m,LANG,nperm=200,controls=ctl,nperm_controls=50))
+r.pop('pmf',None); json.dumps(r,indent=1,default=str)`);
+  document.getElementById('out').textContent=out; document.getElementById('status').textContent='done';
+};
+boot();
+</script>
+</body></html>

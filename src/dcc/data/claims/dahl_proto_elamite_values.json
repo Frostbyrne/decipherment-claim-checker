@@ -1,0 +1,37 @@
+{
+ "id": "dahl_proto_elamite_values",
+ "script": "Proto-Elamite",
+ "corpus": "proto_elamite",
+ "kind": "claim",
+ "quality": "monograph",
+ "citation": "Dahl (2019) proposed Proto-Elamite syllabic values (via sfu-natlang/pe-sign-value-data)",
+ "url": "https://github.com/sfu-natlang/pe-sign-value-data",
+ "languages": [
+  "Elamite"
+ ],
+ "modes": [
+  "lexical",
+  "lm"
+ ],
+ "sign_values": {
+  "M004": "la",
+  "M218": "a",
+  "M259": "ha",
+  "M263": "ha",
+  "M009": "zu",
+  "M371": "u2",
+  "M387": "na",
+  "M219": "ta",
+  "M066": "i",
+  "M352~N": "ki2",
+  "M377~E": "sha",
+  "M096": "e",
+  "M099": "hu2",
+  "M032": "she",
+  "M301": "lu",
+  "M262": "hu",
+  "M372": "ru",
+  "M220": "su2",
+  "M223": "ra"
+ }
+}
