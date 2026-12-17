@@ -1,0 +1,42 @@
+{
+ "id": "ch_davis2024_trios",
+ "script": "Cretan Hieroglyphic",
+ "corpus": "cretan_hieroglyphic",
+ "kind": "claim",
+ "quality": "peer-reviewed (CUP book chapter, OA)",
+ "citation": "B. Davis, 'Investigations into the language(s) behind Cretan Hieroglyphic and Linear A', ch. 8 in M. Civitillo, S. Ferrara & T. Meissner (eds), Cretan Hieroglyphic, Cambridge University Press 2024, pp. 165-190, Table 8.2 'Twenty-one trios of Cretan Hieroglyphic/Linear B/Linear A homomorphs'. doi:10.1017/9781009490122.010",
+ "url": "https://doi.org/10.1017/9781009490122.010",
+ "claimed_language": "the same language as Linear A",
+ "licence": "CC BY-NC-ND 4.0 (Cambridge Core open access)",
+ "languages": [
+  "LinearA_readings",
+  "MycenaeanGreek_LinearB"
+ ],
+ "modes": [
+  "lexical",
+  "lm"
+ ],
+ "notes": "CHIC-to-AB pairs transcribed from Table 8.2 (checked against the extracted chapter text); each value is the Linear B value of the AB sign. CHIC 040 = AB *86 has no Linear B value and is omitted. Davis tests sign-pair (syllabotactic) similarity, not sound values; this entry applies the implied Linear B values.",
+ "sign_values": {
+  "CH042": "a",
+  "CH094": "e",
+  "CH008": "i",
+  "CH038": "ja",
+  "CH007": "mi",
+  "CH012": "mu",
+  "CH052": "ne",
+  "CH095": "ra",
+  "CH031": "re",
+  "CH010": "ri",
+  "CH070": "ro",
+  "CH092": "ru",
+  "CH019": "sa",
+  "CH025": "te",
+  "CH049": "ti",
+  "CH041": "wa",
+  "CH005": "zu",
+  "CH017": "au",
+  "CH006": "nwa",
+  "CH069": "ra2"
+ }
+}

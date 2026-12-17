@@ -1,0 +1,15 @@
+{
+ "id": "indus_rajasankar2025",
+ "script": "Indus",
+ "corpus": "indus",
+ "kind": "claim",
+ "quality": "self-published preprint (Zenodo)",
+ "citation": "Rajasankar R., 'Indus script deciphered: Insights into its language and semantics', Zenodo 18108217 (Dec 2025), Table 1 'Indus sign value Inventory'",
+ "url": "https://zenodo.org/records/18108217",
+ "claimed_language": "Avestan",
+ "licence": "CC BY 4.0",
+ "languages": [],
+ "not_testable": "assigns whole Avestan words (logograms) to about 611 signs, keyed to Fuls (2023) catalogue numbers",
+ "notes": "Example values: fish 220 = ka, 899 = pourvo, 200 = ad. No Avestan lexicon is bundled and the values are mostly words, not syllables.",
+ "sign_values": {}
+}
