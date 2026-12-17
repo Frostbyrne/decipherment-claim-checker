@@ -1,0 +1,71 @@
+name: random-claims
+# Empirical false-positive rate: random 'decipherments' through the same verdict rules (tools/random_claims.py).
+on:
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      max-parallel: 2
+      fail-fast: false
+      matrix:
+        include:
+          - {script: linear_a, start: 0, count: 6}
+          - {script: linear_a, start: 6, count: 6}
+          - {script: linear_a, start: 12, count: 6}
+          - {script: linear_a, start: 18, count: 6}
+          - {script: linear_a, start: 24, count: 6}
+          - {script: phaistos_disc, start: 0, count: 6}
+          - {script: phaistos_disc, start: 6, count: 6}
+          - {script: phaistos_disc, start: 12, count: 6}
+          - {script: phaistos_disc, start: 18, count: 6}
+          - {script: phaistos_disc, start: 24, count: 6}
+          - {script: cretan_hieroglyphic, start: 0, count: 6}
+          - {script: cretan_hieroglyphic, start: 6, count: 6}
+          - {script: cretan_hieroglyphic, start: 12, count: 6}
+          - {script: cretan_hieroglyphic, start: 18, count: 6}
+          - {script: cretan_hieroglyphic, start: 24, count: 6}
+          - {script: cypro_minoan, start: 0, count: 6}
+          - {script: cypro_minoan, start: 6, count: 6}
+          - {script: cypro_minoan, start: 12, count: 6}
+          - {script: cypro_minoan, start: 18, count: 6}
+          - {script: cypro_minoan, start: 24, count: 6}
+          - {script: proto_elamite, start: 0, count: 6}
+          - {script: proto_elamite, start: 6, count: 6}
+          - {script: proto_elamite, start: 12, count: 6}
+          - {script: proto_elamite, start: 18, count: 6}
+          - {script: proto_elamite, start: 24, count: 6}
+          - {script: rongorongo, start: 0, count: 3}
+          - {script: rongorongo, start: 3, count: 3}
+          - {script: rongorongo, start: 6, count: 3}
+          - {script: rongorongo, start: 9, count: 3}
+          - {script: rongorongo, start: 12, count: 3}
+          - {script: rongorongo, start: 15, count: 3}
+          - {script: rongorongo, start: 18, count: 3}
+          - {script: rongorongo, start: 21, count: 3}
+          - {script: rongorongo, start: 24, count: 3}
+          - {script: rongorongo, start: 27, count: 3}
+          - {script: indus, start: 0, count: 3}
+          - {script: indus, start: 3, count: 3}
+          - {script: indus, start: 6, count: 3}
+          - {script: indus, start: 9, count: 3}
+          - {script: indus, start: 12, count: 3}
+          - {script: indus, start: 15, count: 3}
+          - {script: indus, start: 18, count: 3}
+          - {script: indus, start: 21, count: 3}
+          - {script: indus, start: 24, count: 3}
+          - {script: indus, start: 27, count: 3}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: fetch external corpora (not redistributed)
+        run: python -I tools/fetch_ci_corpora.py || true
+      - run: mkdir -p out && NPERM=100 timeout 1620 python -I tools/random_claims.py ${{ matrix.script }} ${{ matrix.start }} ${{ matrix.count }} out/random_${{ matrix.script }}_${{ matrix.start }}.jsonl || echo "timed out or failed"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: random-${{ matrix.script }}-${{ matrix.start }}
+          path: out/
