@@ -9,14 +9,13 @@
  "claimed_language": "Hattic / Luwian-leaning",
  "licence": "CC BY 4.0",
  "languages": [
-  "Luwian",
-  "Hittite"
+  "Luwian"
  ],
  "modes": [
   "lexical",
   "lm"
  ],
- "notes": "Tested as published, keyed to the paper's own sign numbers. The paper says it follows Evans numbering, but its sign names do not match Evans's (its 01 'Plumed Head' is Evans 02; its 45 is a 'word divider', whereas Evans 45 is the wavy band), and its stated sign frequencies do not match the Disc. No Hattic lexicon is bundled; Luwian and Hittite are the closest available. 45 '[DIV]' omitted.",
+ "notes": "Tested as published, keyed to the paper's own sign numbers. The paper says it follows Evans numbering, but its sign names do not match Evans's (its 01 'Plumed Head' is Evans 02; its 45 is a 'word divider', whereas Evans 45 is the wavy band), and its stated sign frequencies do not match the Disc. No Hattic lexicon is bundled; Luwian and Hittite are the closest available. 45 '[DIV]' omitted. Scored only against Luwian, the closest bundled lexicon to the claimed Hattic/Luwian (an earlier run also tried Hittite, which is not claimed).",
  "sign_values": {
   "PD01": "wa",
   "PD02": "na",

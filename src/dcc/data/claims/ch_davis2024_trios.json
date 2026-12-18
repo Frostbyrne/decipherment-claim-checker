@@ -9,14 +9,13 @@
  "claimed_language": "the same language as Linear A",
  "licence": "CC BY-NC-ND 4.0 (Cambridge Core open access)",
  "languages": [
-  "LinearA_readings",
-  "MycenaeanGreek_LinearB"
+  "LinearA_readings"
  ],
  "modes": [
   "lexical",
   "lm"
  ],
- "notes": "CHIC-to-AB pairs transcribed from Table 8.2 (checked against the extracted chapter text); each value is the Linear B value of the AB sign. CHIC 040 = AB *86 has no Linear B value and is omitted. Davis tests sign-pair (syllabotactic) similarity, not sound values; this entry applies the implied Linear B values.",
+ "notes": "CHIC-to-AB pairs transcribed from Table 8.2 (checked against the extracted chapter text); each value is the Linear B value of the AB sign. CHIC 040 = AB *86 has no Linear B value and is omitted. Davis tests sign-pair (syllabotactic) similarity, not sound values; this entry applies the implied Linear B values. Scored only against the claimed language (the language of Linear A).",
  "sign_values": {
   "CH042": "a",
   "CH094": "e",

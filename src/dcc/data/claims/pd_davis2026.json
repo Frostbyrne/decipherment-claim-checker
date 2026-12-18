@@ -9,14 +9,13 @@
  "claimed_language": "the language of Linear A (author: an explicitly artificial exercise, not a decipherment)",
  "licence": "CC BY-NC-ND 4.0",
  "languages": [
-  "LinearA_readings",
-  "MycenaeanGreek_LinearB"
+  "LinearA_readings"
  ],
  "modes": [
   "lexical",
   "lm"
  ],
- "notes": "Table 49 orders signs by value, not by Evans number; values were keyed to Evans numbers by aligning Davis's full transliteration (Table 51) word by word with the Evans-numbered Disc text (61 words, no conflicts, 45 signs one-to-one; A8's damaged sign dropped as Davis does). PD37 = A *301 (no phonetic value) is omitted. 15 values are seeded from Linear A homomorphs and 30 fitted to Linear A sign-pair statistics, so a sign-pair test would be circular; the checker's lexical and language-model tests do not use sign-pair statistics of Linear A.",
+ "notes": "Table 49 orders signs by value, not by Evans number; values were keyed to Evans numbers by aligning Davis's full transliteration (Table 51) word by word with the Evans-numbered Disc text (61 words, no conflicts, 45 signs one-to-one; A8's damaged sign dropped as Davis does). PD37 = A *301 (no phonetic value) is omitted. 15 values are seeded from Linear A homomorphs and 30 fitted to Linear A sign-pair statistics, so a sign-pair test would be circular; the checker's lexical and language-model tests do not use sign-pair statistics of Linear A. Scored only against the claimed language (the language of Linear A). A LANGUAGE-LIKE result under the Linear A model is expected by construction, because 30 of the values were fitted to Linear A sign-pair statistics: it is not independent evidence.",
  "sign_values": {
   "PD01": "tu",
   "PD02": "a",
