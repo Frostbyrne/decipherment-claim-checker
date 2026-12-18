@@ -67,6 +67,11 @@ Calibration and full method: <a href="https://frostbyrne.github.io/linear-a-test
 <li>Lexicons: Wiktionary via kaikki.org (CC BY-SA).</li>
 <li>Elamite: CDLI.</li>
 </ul>
+<h2>How often does noise pass?</h2>
+<p>As a control, I ran <b>210 random "decipherments"</b> (30 per script, each sized and valued like a real claim for that script) through exactly the same tests and verdict rules. Every one is false by construction.
+<b>None passed</b> (0/210; 95% upper bound 1.4%). 87% came out <span class="v FAIL">FAIL</span>, so a FAIL means "no better than a random value table".
+3.8% came out <span class="v LANGUAGE-LIKE">LANGUAGE-LIKE</span>, about the rate the test allows by chance, so that label never identifies a language.
+Real claims are LANGUAGE-LIKE more often (5 of 31, 16%), as expected when they reuse Linear B values. Details: <a href="https://github.com/Frostbyrne/decipherment-claim-checker#random-claim-baseline-how-often-does-noise-pass">README</a>, <code>results/random_claims.jsonl</code>.</p>
 <p class="small"><b>Correction, 2026-12-07:</b> claimed values had been re-spelled as one string per word, merging vowels across sign boundaries. Fixed in v0.2.3; all entries re-scored and five verdicts changed (Dahl and Rao 1982: LANGUAGE-LIKE → FAIL, from the fix; Colless: LANGUAGE-LIKE → INCONCLUSIVE, and Lackadaisical 2025 Cypro-Minoan and Kak 1988: INCONCLUSIVE → FAIL, which sit on a decision threshold). Details in the <a href="https://github.com/Frostbyrne/decipherment-claim-checker#corrections">README</a>.</p>
 <p class="small">Claims are listed with their sources. Built with AI assistance (Claude). Code is MIT; data is under source licences.</p>
 

@@ -11987,6 +11987,1269 @@
     }
    ],
    "verdict": "FAIL"
+  },
+  {
+   "id": "pd_brown2026",
+   "script": "Phaistos Disc",
+   "corpus": "phaistos_disc",
+   "kind": "claim",
+   "quality": "self-published preprint (Zenodo); probably AI-generated",
+   "citation": "N. Brown (Navatronics Media Labs), 'The Phaistos Disc Decoded - A Hypothetical Alphabet Model', Zenodo 23659857 (Oct 2026), Table 1",
+   "url": "https://zenodo.org/records/23659857",
+   "languages": [
+    "Luwian"
+   ],
+   "claimed_language": "Hattic / Luwian-leaning",
+   "n_values": 44,
+   "results": [
+    {
+     "mode": "lexical",
+     "language": "Luwian",
+     "minsyl": 4,
+     "n_readable_types": 32,
+     "n_mapped_signs": 44,
+     "lexicon_size": 57,
+     "alpha_bonferroni": 0.002173913043478261,
+     "K": 0,
+     "null_mean": 0.0,
+     "z": null,
+     "p": 1.0,
+     "hits": [],
+     "controls": {
+      "Akkadian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "AncientGreek": {
+       "K": 0,
+       "null_mean": 0.0005364260449829406,
+       "z": -0.02316708769624861,
+       "p": 1.0
+      },
+      "Aramaic": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Basque": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Egyptian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Elamite": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Etruscan": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Georgian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Hebrew": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Hittite": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Hungarian": {
+       "K": 0,
+       "null_mean": 8.6100185536786e-08,
+       "z": -0.00029342834380820915,
+       "p": 1.0
+      },
+      "Hurrian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Nahuatl": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "OldGeorgian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "OldPersian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "ProtoSemitic": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "RapaNui": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Sanskrit": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Sumerian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Syriac": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Tamil": {
+       "K": 0,
+       "null_mean": 0.008061611761328247,
+       "z": -0.09015059358810167,
+       "p": 1.0
+      },
+      "Ugaritic": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      }
+     },
+     "max_control_z": -0.00029342834380820915,
+     "controls_significant": [],
+     "perm_null_mean": 0.0,
+     "p_perm": 1.0,
+     "power": 0.00025,
+     "verdict": "INCONCLUSIVE",
+     "seconds": 1.5
+    },
+    {
+     "mode": "lm",
+     "language": "Luwian",
+     "n_runs": 57,
+     "n_mapped_signs": 44,
+     "lm_words": 57,
+     "obs": -3.3925255739259037,
+     "null_mean": -3.4788324460116384,
+     "z": 1.304403560821312,
+     "p": 0.11295681063122924,
+     "controls": {
+      "Akkadian": {
+       "z": 1.556631891634161,
+       "p": 0.07920792079207921
+      },
+      "AncientGreek": {
+       "z": -0.590239854632179,
+       "p": 0.7128712871287128
+      },
+      "Aramaic": {
+       "z": 0.13296576993899983,
+       "p": 0.48514851485148514
+      },
+      "Basque": {
+       "z": -0.07255560581779999,
+       "p": 0.5247524752475248
+      },
+      "Elamite": {
+       "z": -0.15677701472591993,
+       "p": 0.5247524752475248
+      },
+      "Etruscan": {
+       "z": -0.965350848668286,
+       "p": 0.7920792079207921
+      },
+      "Georgian": {
+       "z": -0.23587596518275442,
+       "p": 0.594059405940594
+      },
+      "Hebrew": {
+       "z": 0.6467565887337622,
+       "p": 0.27722772277227725
+      },
+      "Hittite": {
+       "z": 1.4915605849876603,
+       "p": 0.07920792079207921
+      },
+      "Hungarian": {
+       "z": 0.056918893272204917,
+       "p": 0.49504950495049505
+      },
+      "Nahuatl": {
+       "z": -0.7139554127665869,
+       "p": 0.7821782178217822
+      },
+      "OldGeorgian": {
+       "z": 0.24291931945630135,
+       "p": 0.36633663366336633
+      },
+      "OldPersian": {
+       "z": 1.3826843268445854,
+       "p": 0.09900990099009901
+      },
+      "ProtoSemitic": {
+       "z": 2.234508414829861,
+       "p": 0.0297029702970297
+      },
+      "RapaNui": {
+       "z": 0.31814692112254495,
+       "p": 0.38613861386138615
+      },
+      "Sanskrit": {
+       "z": 1.785528329595168,
+       "p": 0.04950495049504951
+      },
+      "Sumerian": {
+       "z": 1.1267294375992862,
+       "p": 0.1485148514851485
+      },
+      "Syriac": {
+       "z": 0.288837603649732,
+       "p": 0.4158415841584158
+      },
+      "Tamil": {
+       "z": 0.35801807967645355,
+       "p": 0.3564356435643564
+      }
+     },
+     "max_control_z": 2.234508414829861,
+     "alpha_bonferroni": 0.0025,
+     "controls_significant": [],
+     "power_planted_ideal": 0.35,
+     "power": 0.7537768802585549,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "verdict": "INCONCLUSIVE",
+     "seconds": 5.7
+    }
+   ],
+   "verdict": "INCONCLUSIVE"
+  },
+  {
+   "id": "indus_rajasankar2025",
+   "script": "Indus",
+   "corpus": "indus",
+   "kind": "claim",
+   "quality": "self-published preprint (Zenodo)",
+   "citation": "Rajasankar R., 'Indus script deciphered: Insights into its language and semantics', Zenodo 18108217 (Dec 2025), Table 1 'Indus sign value Inventory'",
+   "url": "https://zenodo.org/records/18108217",
+   "languages": [],
+   "claimed_language": "Avestan",
+   "n_values": 0,
+   "results": [],
+   "verdict": "NOT TESTABLE",
+   "reason": "assigns whole Avestan words (logograms) to about 611 signs, keyed to Fuls (2023) catalogue numbers; the syllabic protocol tests sound values only"
+  },
+  {
+   "id": "pd_davis2026",
+   "script": "Phaistos Disc",
+   "corpus": "phaistos_disc",
+   "kind": "claim",
+   "quality": "peer-reviewed (Annual of the British School at Athens, OA)",
+   "citation": "B. Davis, 'Syllabotactic investigation into the text on the Phaistos Disk', Annual of the British School at Athens (published online 2 Dec 2026), pp. 1-34, Table 49 'Experimental PD syllabary'. doi:10.1017/S0068245426100446",
+   "url": "https://doi.org/10.1017/S0068245426100446",
+   "languages": [
+    "LinearA_readings"
+   ],
+   "claimed_language": "the language of Linear A (author: an explicitly artificial exercise, not a decipherment)",
+   "n_values": 44,
+   "results": [
+    {
+     "mode": "lexical",
+     "language": "LinearA_readings",
+     "minsyl": 4,
+     "n_readable_types": 31,
+     "n_mapped_signs": 44,
+     "lexicon_size": 510,
+     "alpha_bonferroni": 0.0020833333333333333,
+     "K": 0,
+     "null_mean": 0.0,
+     "z": null,
+     "p": 1.0,
+     "hits": [],
+     "controls": {
+      "Akkadian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "AncientGreek": {
+       "K": 0,
+       "null_mean": 9.190080283871804e-05,
+       "z": -0.009586931175956343,
+       "p": 1.0
+      },
+      "Aramaic": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Basque": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Egyptian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Elamite": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Etruscan": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Georgian": {
+       "K": 0,
+       "null_mean": 0.3049798523623126,
+       "z": -0.6576286436810322,
+       "p": 0.9999999999999999
+      },
+      "Hebrew": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Hittite": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Hungarian": {
+       "K": 0,
+       "null_mean": 0.01153769744829336,
+       "z": -0.10803874174855665,
+       "p": 1.0
+      },
+      "Hurrian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Luwian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Nahuatl": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "OldGeorgian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "OldPersian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "ProtoSemitic": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "RapaNui": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Sanskrit": {
+       "K": 0,
+       "null_mean": 0.002640641174267766,
+       "z": -0.051455151559233706,
+       "p": 1.0
+      },
+      "Sumerian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Syriac": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Tamil": {
+       "K": 0,
+       "null_mean": 0.056303679673396445,
+       "z": -0.24425994699393672,
+       "p": 1.0
+      },
+      "Ugaritic": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      }
+     },
+     "max_control_z": -0.009586931175956343,
+     "controls_significant": [],
+     "perm_null_mean": 0.0,
+     "p_perm": 1.0,
+     "power": 0.00325,
+     "verdict": "INCONCLUSIVE",
+     "seconds": 1.3
+    },
+    {
+     "mode": "lm",
+     "language": "LinearA_readings",
+     "n_runs": 61,
+     "n_mapped_signs": 44,
+     "lm_words": 510,
+     "obs": -3.290758679483661,
+     "null_mean": -3.7198203192057235,
+     "z": 5.246123336887853,
+     "p": 0.0033222591362126247,
+     "controls": {
+      "Akkadian": {
+       "z": 2.7585111182865,
+       "p": 0.009900990099009901
+      },
+      "AncientGreek": {
+       "z": 2.1322209715877602,
+       "p": 0.019801980198019802
+      },
+      "Aramaic": {
+       "z": 1.6358211797967535,
+       "p": 0.06930693069306931
+      },
+      "Basque": {
+       "z": 2.66148844781826,
+       "p": 0.019801980198019802
+      },
+      "Elamite": {
+       "z": 2.4143359094525154,
+       "p": 0.009900990099009901
+      },
+      "Etruscan": {
+       "z": 3.0335143140685417,
+       "p": 0.009900990099009901
+      },
+      "Georgian": {
+       "z": 0.8461429127222053,
+       "p": 0.21782178217821782
+      },
+      "Hebrew": {
+       "z": 0.8569675325632622,
+       "p": 0.2079207920792079
+      },
+      "Hittite": {
+       "z": 1.4196499298198002,
+       "p": 0.09900990099009901
+      },
+      "Hungarian": {
+       "z": 1.1956180141787116,
+       "p": 0.09900990099009901
+      },
+      "Nahuatl": {
+       "z": 0.8037224419272067,
+       "p": 0.2079207920792079
+      },
+      "OldGeorgian": {
+       "z": 0.9639313311291059,
+       "p": 0.1485148514851485
+      },
+      "OldPersian": {
+       "z": 1.6882179588038269,
+       "p": 0.039603960396039604
+      },
+      "ProtoSemitic": {
+       "z": 2.2902599097868452,
+       "p": 0.0297029702970297
+      },
+      "RapaNui": {
+       "z": 2.3827621485346513,
+       "p": 0.019801980198019802
+      },
+      "Sanskrit": {
+       "z": 2.989988324196391,
+       "p": 0.009900990099009901
+      },
+      "Sumerian": {
+       "z": 2.5490081141930716,
+       "p": 0.009900990099009901
+      },
+      "Syriac": {
+       "z": 0.9287016649423906,
+       "p": 0.16831683168316833
+      },
+      "Tamil": {
+       "z": 2.4637943856599147,
+       "p": 0.009900990099009901
+      }
+     },
+     "max_control_z": 3.0335143140685417,
+     "alpha_bonferroni": 0.0025,
+     "controls_significant": [],
+     "power_planted_ideal": 1.0,
+     "power": 0.8719163067872857,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "verdict": "NONSPECIFIC",
+     "reason": "readings are more language-like than shuffled values, but this test cannot tell which language (calibration)",
+     "seconds": 5.7
+    }
+   ],
+   "verdict": "LANGUAGE-LIKE"
+  },
+  {
+   "id": "ch_davis2024_trios",
+   "script": "Cretan Hieroglyphic",
+   "corpus": "cretan_hieroglyphic",
+   "kind": "claim",
+   "quality": "peer-reviewed (CUP book chapter, OA)",
+   "citation": "B. Davis, 'Investigations into the language(s) behind Cretan Hieroglyphic and Linear A', ch. 8 in M. Civitillo, S. Ferrara & T. Meissner (eds), Cretan Hieroglyphic, Cambridge University Press 2024, pp. 165-190, Table 8.2 'Twenty-one trios of Cretan Hieroglyphic/Linear B/Linear A homomorphs'. doi:10.1017/9781009490122.010",
+   "url": "https://doi.org/10.1017/9781009490122.010",
+   "languages": [
+    "LinearA_readings"
+   ],
+   "claimed_language": "the same language as Linear A",
+   "n_values": 20,
+   "results": [
+    {
+     "mode": "lexical",
+     "language": "LinearA_readings",
+     "minsyl": 4,
+     "n_readable_types": 1,
+     "n_mapped_signs": 20,
+     "lexicon_size": 510,
+     "alpha_bonferroni": 0.0020833333333333333,
+     "K": 0,
+     "null_mean": 0.0,
+     "z": null,
+     "p": 1.0,
+     "hits": [],
+     "verdict": "UNREADABLE",
+     "reason": "only 1 words of >= 4 syllables are readable under the claimed values",
+     "seconds": 0.0
+    },
+    {
+     "mode": "lm",
+     "language": "LinearA_readings",
+     "n_runs": 159,
+     "n_mapped_signs": 20,
+     "lm_words": 510,
+     "obs": -3.1489282915157775,
+     "null_mean": -3.4958754383160886,
+     "z": 2.53956012507708,
+     "p": 0.013289036544850499,
+     "controls": {
+      "Akkadian": {
+       "z": 0.26445989547147264,
+       "p": 0.40594059405940597
+      },
+      "AncientGreek": {
+       "z": -1.301271749405319,
+       "p": 0.8910891089108911
+      },
+      "Aramaic": {
+       "z": 1.2806893395510948,
+       "p": 0.13861386138613863
+      },
+      "Basque": {
+       "z": 0.626485779534874,
+       "p": 0.24752475247524752
+      },
+      "Elamite": {
+       "z": -0.6938942120744749,
+       "p": 0.7326732673267327
+      },
+      "Etruscan": {
+       "z": 0.43382647998735296,
+       "p": 0.32673267326732675
+      },
+      "Georgian": {
+       "z": -0.6874619424145251,
+       "p": 0.7722772277227723
+      },
+      "Hebrew": {
+       "z": 0.620915848343784,
+       "p": 0.3069306930693069
+      },
+      "Hittite": {
+       "z": -0.6213944671622413,
+       "p": 0.7425742574257426
+      },
+      "Hungarian": {
+       "z": 0.026636307844082312,
+       "p": 0.5247524752475248
+      },
+      "Nahuatl": {
+       "z": 0.54695075851915,
+       "p": 0.3069306930693069
+      },
+      "OldGeorgian": {
+       "z": -0.3941294268452345,
+       "p": 0.5841584158415841
+      },
+      "OldPersian": {
+       "z": 0.1814688538562728,
+       "p": 0.4752475247524752
+      },
+      "ProtoSemitic": {
+       "z": 0.28746609647970855,
+       "p": 0.36633663366336633
+      },
+      "RapaNui": {
+       "z": -1.1689970249399095,
+       "p": 0.8712871287128713
+      },
+      "Sanskrit": {
+       "z": 0.6969383409544405,
+       "p": 0.25742574257425743
+      },
+      "Sumerian": {
+       "z": 0.29113806824255,
+       "p": 0.3564356435643564
+      },
+      "Syriac": {
+       "z": 1.2717803919840325,
+       "p": 0.1188118811881188
+      },
+      "Tamil": {
+       "z": 0.2538175270163033,
+       "p": 0.38613861386138615
+      }
+     },
+     "max_control_z": 1.2806893395510948,
+     "alpha_bonferroni": 0.0025,
+     "controls_significant": [],
+     "power_planted_ideal": 1.0,
+     "power": 0.9141245113328398,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "verdict": "NONSPECIFIC",
+     "reason": "readings are more language-like than shuffled values, but this test cannot tell which language (calibration)",
+     "seconds": 16.0
+    }
+   ],
+   "verdict": "LANGUAGE-LIKE"
+  },
+  {
+   "id": "pd_leonhardt2023",
+   "script": "Phaistos Disc",
+   "corpus": "phaistos_disc",
+   "kind": "claim",
+   "quality": "self-published preprint (Zenodo)",
+   "citation": "G. Leonhardt, 'Celebrating the Phaistos Disc: Decipherment in Mycenaean Transcription and Greek Translation', Zenodo 7513595 (2023)",
+   "url": "https://zenodo.org/records/7513595",
+   "languages": [
+    "MycenaeanGreek_LinearB",
+    "AncientGreek"
+   ],
+   "claimed_language": "Mycenaean Greek (acrophonic values)",
+   "n_values": 45,
+   "results": [
+    {
+     "mode": "lexical",
+     "language": "MycenaeanGreek_LinearB",
+     "minsyl": 4,
+     "n_readable_types": 37,
+     "n_mapped_signs": 45,
+     "lexicon_size": 4467,
+     "alpha_bonferroni": 0.0020833333333333333,
+     "K": 0,
+     "null_mean": 0.09624399179159249,
+     "z": -0.3186438964780041,
+     "p": 1.0,
+     "hits": [],
+     "controls": {
+      "Akkadian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "AncientGreek": {
+       "K": 0,
+       "null_mean": 0.5346404706553369,
+       "z": -1.0560642347851947,
+       "p": 0.9999999999999999
+      },
+      "Aramaic": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Basque": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Egyptian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Elamite": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Etruscan": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Georgian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Hebrew": {
+       "K": 0,
+       "null_mean": 0.02706639313417436,
+       "z": -0.16679137552187825,
+       "p": 1.0
+      },
+      "Hittite": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Hungarian": {
+       "K": 0,
+       "null_mean": 0.012433821627714559,
+       "z": -0.11214574713032058,
+       "p": 1.0
+      },
+      "Hurrian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Luwian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Nahuatl": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "OldGeorgian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "OldPersian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "ProtoSemitic": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "RapaNui": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Sanskrit": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Sumerian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Syriac": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Tamil": {
+       "K": 0,
+       "null_mean": 0.15343481880016885,
+       "z": -0.4257275557039844,
+       "p": 1.0
+      },
+      "Ugaritic": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      }
+     },
+     "max_control_z": -0.11214574713032058,
+     "controls_significant": [],
+     "perm_null_mean": 0.016666666666666666,
+     "p_perm": 1.0,
+     "power": 0.0005,
+     "verdict": "INCONCLUSIVE",
+     "seconds": 1.7
+    },
+    {
+     "mode": "lm",
+     "language": "MycenaeanGreek_LinearB",
+     "n_runs": 61,
+     "n_mapped_signs": 45,
+     "lm_words": 4467,
+     "obs": -4.231384802135026,
+     "null_mean": -3.902962071669825,
+     "z": -2.6128514953125244,
+     "p": 0.9900332225913622,
+     "controls": {
+      "Akkadian": {
+       "z": -2.146559903038745,
+       "p": 0.9900990099009901
+      },
+      "AncientGreek": {
+       "z": -1.6572397110261827,
+       "p": 0.9405940594059405
+      },
+      "Aramaic": {
+       "z": -1.242257986192337,
+       "p": 0.8811881188118812
+      },
+      "Basque": {
+       "z": 1.4390764607824373,
+       "p": 0.09900990099009901
+      },
+      "Elamite": {
+       "z": -1.5013628169190494,
+       "p": 0.9504950495049505
+      },
+      "Etruscan": {
+       "z": -1.0935583213510287,
+       "p": 0.8514851485148515
+      },
+      "Georgian": {
+       "z": -2.7886662883846745,
+       "p": 0.9900990099009901
+      },
+      "Hebrew": {
+       "z": -0.07093457362078864,
+       "p": 0.5742574257425742
+      },
+      "Hittite": {
+       "z": -1.8021951572597104,
+       "p": 0.9702970297029703
+      },
+      "Hungarian": {
+       "z": -0.4039255326143304,
+       "p": 0.6732673267326733
+      },
+      "Nahuatl": {
+       "z": 0.49451737751981323,
+       "p": 0.32673267326732675
+      },
+      "OldGeorgian": {
+       "z": -1.697900755698148,
+       "p": 0.900990099009901
+      },
+      "OldPersian": {
+       "z": -1.7904800359150217,
+       "p": 0.9900990099009901
+      },
+      "ProtoSemitic": {
+       "z": -1.2934494529134453,
+       "p": 0.8910891089108911
+      },
+      "RapaNui": {
+       "z": -0.5092581305081089,
+       "p": 0.6831683168316832
+      },
+      "Sanskrit": {
+       "z": 0.10472553065877135,
+       "p": 0.40594059405940597
+      },
+      "Sumerian": {
+       "z": -1.0339030068422155,
+       "p": 0.8217821782178217
+      },
+      "Syriac": {
+       "z": -1.635861518919619,
+       "p": 0.9504950495049505
+      },
+      "Tamil": {
+       "z": 0.0746091808309406,
+       "p": 0.5148514851485149
+      }
+     },
+     "max_control_z": 1.4390764607824373,
+     "alpha_bonferroni": 0.0025,
+     "controls_significant": [],
+     "power_planted_ideal": 1.0,
+     "power": 0.9396697718867063,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "verdict": "FAIL",
+     "reason": "readings are no more language-like than shuffled values, although real text of this size would show it",
+     "seconds": 6.8
+    },
+    {
+     "mode": "lexical",
+     "language": "AncientGreek",
+     "minsyl": 4,
+     "n_readable_types": 37,
+     "n_mapped_signs": 45,
+     "lexicon_size": 32294,
+     "alpha_bonferroni": 0.002173913043478261,
+     "K": 0,
+     "null_mean": 0.5346404706553369,
+     "z": -1.0560642347851947,
+     "p": 0.9999999999999999,
+     "hits": [],
+     "controls": {
+      "Akkadian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Aramaic": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Basque": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Egyptian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Elamite": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Etruscan": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Georgian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Hebrew": {
+       "K": 0,
+       "null_mean": 0.02706639313417436,
+       "z": -0.16679137552187825,
+       "p": 1.0
+      },
+      "Hittite": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Hungarian": {
+       "K": 0,
+       "null_mean": 0.012433821627714559,
+       "z": -0.11214574713032058,
+       "p": 1.0
+      },
+      "Hurrian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Luwian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Nahuatl": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "OldGeorgian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "OldPersian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "ProtoSemitic": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "RapaNui": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Sanskrit": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Sumerian": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Syriac": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      },
+      "Tamil": {
+       "K": 0,
+       "null_mean": 0.15343481880016885,
+       "z": -0.4257275557039844,
+       "p": 1.0
+      },
+      "Ugaritic": {
+       "K": 0,
+       "null_mean": 0.0,
+       "z": null,
+       "p": 1.0
+      }
+     },
+     "max_control_z": -0.11214574713032058,
+     "controls_significant": [],
+     "perm_null_mean": 0.06,
+     "p_perm": 1.0,
+     "power": 0.12225,
+     "verdict": "INCONCLUSIVE",
+     "seconds": 1.6
+    },
+    {
+     "mode": "lm",
+     "language": "AncientGreek",
+     "n_runs": 61,
+     "n_mapped_signs": 45,
+     "lm_words": 32294,
+     "obs": -4.573451329469317,
+     "null_mean": -4.220877555998466,
+     "z": -1.701151771037452,
+     "p": 0.9667774086378738,
+     "controls": {
+      "Akkadian": {
+       "z": -1.7253996425849025,
+       "p": 0.9702970297029703
+      },
+      "Aramaic": {
+       "z": -1.4159302914906624,
+       "p": 0.9306930693069307
+      },
+      "Basque": {
+       "z": 1.2253736826669706,
+       "p": 0.09900990099009901
+      },
+      "Elamite": {
+       "z": -1.3815688920098972,
+       "p": 0.9108910891089109
+      },
+      "Etruscan": {
+       "z": -1.2305324525206993,
+       "p": 0.9108910891089109
+      },
+      "Georgian": {
+       "z": -2.3958775139399613,
+       "p": 0.9801980198019802
+      },
+      "Hebrew": {
+       "z": -0.16408330715725353,
+       "p": 0.5247524752475248
+      },
+      "Hittite": {
+       "z": -1.797252415861391,
+       "p": 0.9603960396039604
+      },
+      "Hungarian": {
+       "z": -0.42717760541064803,
+       "p": 0.6534653465346535
+      },
+      "Nahuatl": {
+       "z": 0.27728162377468535,
+       "p": 0.39603960396039606
+      },
+      "OldGeorgian": {
+       "z": -1.6867841575589475,
+       "p": 0.9306930693069307
+      },
+      "OldPersian": {
+       "z": -2.1418429637829126,
+       "p": 0.9900990099009901
+      },
+      "ProtoSemitic": {
+       "z": -1.197919798977838,
+       "p": 0.8910891089108911
+      },
+      "RapaNui": {
+       "z": -0.30659500364208553,
+       "p": 0.5742574257425742
+      },
+      "Sanskrit": {
+       "z": 0.04602458574419038,
+       "p": 0.504950495049505
+      },
+      "Sumerian": {
+       "z": -1.1402118392094025,
+       "p": 0.8811881188118812
+      },
+      "Syriac": {
+       "z": -2.097976942343327,
+       "p": 0.9702970297029703
+      },
+      "Tamil": {
+       "z": 0.2416088341280613,
+       "p": 0.39603960396039606
+      }
+     },
+     "max_control_z": 1.2253736826669706,
+     "alpha_bonferroni": 0.002631578947368421,
+     "controls_significant": [],
+     "power_planted_ideal": 1.0,
+     "power": 0.85,
+     "power_basis": "language-likeness power on real Linear B text with 20% of values wrong",
+     "verdict": "FAIL",
+     "reason": "readings are no more language-like than shuffled values, although real text of this size would show it",
+     "seconds": 7.3
+    }
+   ],
+   "verdict": "FAIL"
   }
- ]
+ ],
+ "random_baseline": {
+  "method": "tools/random_claims.py: 30 random sign-value tables per script, sized like real claims, Linear B-weighted CV values, random bundled lexicon, lexical + LM tests, same verdict rules",
+  "n": 210,
+  "by_script": {
+   "cretan_hieroglyphic": {
+    "FAIL": 30
+   },
+   "cypro_minoan": {
+    "FAIL": 25,
+    "LANGUAGE-LIKE": 2,
+    "INCONCLUSIVE": 3
+   },
+   "indus": {
+    "FAIL": 29,
+    "LANGUAGE-LIKE": 1
+   },
+   "linear_a": {
+    "FAIL": 27,
+    "LANGUAGE-LIKE": 3
+   },
+   "phaistos_disc": {
+    "INCONCLUSIVE": 11,
+    "FAIL": 13,
+    "UNREADABLE": 6
+   },
+   "proto_elamite": {
+    "FAIL": 30
+   },
+   "rongorongo": {
+    "FAIL": 28,
+    "LANGUAGE-LIKE": 2
+   }
+  },
+  "total": {
+   "FAIL": 182,
+   "LANGUAGE-LIKE": 8,
+   "INCONCLUSIVE": 14,
+   "UNREADABLE": 6
+  },
+  "false_pass_rate": {
+   "k": 0,
+   "n": 210,
+   "upper95": 0.0142
+  }
+ }
 }

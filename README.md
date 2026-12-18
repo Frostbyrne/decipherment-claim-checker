@@ -40,7 +40,39 @@ The protocol's false-positive rate on unrelated control languages is 2 in 1,820 
 
 Lexicons: 21 languages from Wiktionary via kaikki.org (CC BY-SA 4.0); Elamite from CDLI; and two derived target lexicons (Mycenaean Greek from Linear B, and Linear A readings). Derived lexicons are never used as controls.
 
-## Leaderboard (v0.2.3: 36 entries across 7 scripts, including the Linear B positive control)
+## Random-claim baseline: how often does noise pass?
+
+`tools/random_claims.py` (workflow `random_claims.yml`) generates **30 random "decipherments" per script, 210 in total**,
+and runs them through exactly the same tests and verdict rules as the real claims. Each fake is built to resemble a
+real claim for its script:
+- the number of valued signs is drawn from the real claims' sizes;
+- the signs come from the script's most frequent signs;
+- the values are CV syllables weighted by Linear B value frequencies;
+- the claimed language is a random bundled lexicon.
+
+Every random claim is false by construction. Results are in `results/random_claims.jsonl`.
+
+| Script | FAIL | INCONCLUSIVE | LANGUAGE-LIKE | UNREADABLE | PASS / NONSPECIFIC |
+|---|---|---|---|---|---|
+| Linear A | 27 | 0 | 3 | 0 | 0 |
+| Phaistos Disc | 13 | 11 | 0 | 6 | 0 |
+| Rongorongo | 28 | 0 | 2 | 0 | 0 |
+| Indus | 29 | 0 | 1 | 0 | 0 |
+| Proto-Elamite | 30 | 0 | 0 | 0 | 0 |
+| Cretan Hieroglyphic | 30 | 0 | 0 | 0 | 0 |
+| Cypro-Minoan | 25 | 3 | 2 | 0 | 0 |
+| **All** | **182** | **14** | **8 (3.8%)** | **6** | **0** |
+
+- **False-pass rate: 0 of 210** (95% upper bound 1.4%). The checker has never passed a random claim, and the one real
+  PASS is the Linear B positive control.
+- **A FAIL means "no better than random".** 87% of random claims FAIL. Phaistos is the exception: a single 241-sign
+  text often leaves even random claims INCONCLUSIVE or UNREADABLE.
+- **LANGUAGE-LIKE is weak evidence.** Random claims get it 3.8% of the time, near the 5% the test allows. Real claims
+  get it more often (5 of 31 testable claims, 16%; one-sided Fisher p = 0.016). That is expected: several real claims
+  reuse Linear B values, which carry real Aegean sound patterns, and one (Davis 2026) was fitted to Linear A by design.
+  LANGUAGE-LIKE never identifies a language.
+
+## Leaderboard (v0.3.0: 41 entries across 7 scripts, including the Linear B positive control)
 
 `tools/build_leaderboard.py` runs every claim in `src/dcc/data/claims/`. To add a claim, open a pull request with a claim JSON giving citation, URL, claimed language(s) and sign values.
 
